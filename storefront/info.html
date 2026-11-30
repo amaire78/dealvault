@@ -3,87 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About &amp; Legal — DealVault</title>
+<title>About, Disclosure, Privacy and Contact | DealVault</title>
+<meta name="description" content="Who runs DealVault, how we make money, our privacy policy, terms of use and how to contact us.">
 <link rel="canonical" href="https://www.dealvault.us/info.html">
+<meta property="og:title" content="About, Disclosure, Privacy and Contact | DealVault">
+<meta property="og:description" content="Who runs DealVault, how we make money, our privacy policy, terms of use and how to contact us.">
+<meta property="og:url" content="https://www.dealvault.us/info.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DealVault">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "DealVault", "url": "https://www.dealvault.us/", "logo": "https://www.dealvault.us/favicon.svg", "email": "hello@dealvault.us"}</script>
 <style>
-  :root{--bg:#12151a;--panel-line:#2a2f38;--gold:#c9a227;--text:#eef0f2;--muted:#8b93a1;}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;}
-  a{color:var(--gold);}
-  .wrap{max-width:720px;margin:0 auto;padding:0 24px;}
-  header{border-bottom:1px solid var(--panel-line);padding:20px 0;}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;}
-  .logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;display:flex;align-items:center;gap:10px;color:var(--text);}
-  .logo img{width:30px;height:30px;border-radius:50%;display:block;}
-  nav a{margin-left:24px;color:var(--muted);font-size:.9rem;text-decoration:none;}
-  main{padding:60px 0;}
-  h1{font-family:'Fraunces',serif;font-size:2rem;margin:36px 0 12px;}
-  h1:first-of-type{margin-top:0;}
-  p{color:var(--muted);margin-bottom:14px;}
-  ul{color:var(--muted);margin:0 0 14px 20px;}
-  li{margin-bottom:6px;}
-  .callout{border-left:3px solid var(--gold);background:#171b21;padding:18px 20px;margin-bottom:16px;}
-  .callout p{color:var(--text);margin-bottom:0;}
-  footer{border-top:1px solid var(--panel-line);padding:40px 0;text-align:center;color:var(--muted);font-size:.85rem;}
+:root{--bg:#12151a;--panel:#1b1f26;--panel-line:#2a2f38;--gold:#c9a227;--gold-dim:#8a7020;--text:#eef0f2;--muted:#9aa2af;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px;}
+.narrow{max-width:740px;}
+header{border-bottom:1px solid var(--panel-line);padding:20px 0;}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;letter-spacing:.02em;display:flex;align-items:center;gap:10px;}
+.logo img{width:30px;height:30px;border-radius:50%;display:block;}
+nav{display:flex;flex-wrap:wrap;align-items:center;}
+nav a{margin-left:22px;color:var(--muted);font-size:.92rem;}
+nav a:hover{color:var(--text);}
+.hero{padding:64px 0 36px;text-align:center;}
+.kicker{font-family:'Roboto Mono',monospace;font-size:.75rem;letter-spacing:.15em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(2.2rem,6vw,3.6rem);margin:14px 0 18px;letter-spacing:-.01em;line-height:1.15;}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:600px;margin:0 auto;}
+.catbar{border-top:1px solid var(--panel-line);border-bottom:1px solid var(--panel-line);background:var(--panel);padding:18px 0;}
+.cats{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;color:var(--muted);justify-content:center;}
+.cats a:hover,.cats a.on{color:var(--gold);}
+.section{padding:48px 0;border-top:1px solid var(--panel-line);}
+.section h2{font-family:'Fraunces',serif;font-size:1.6rem;margin-bottom:6px;}
+.section .sub{color:var(--muted);font-size:.95rem;margin-bottom:26px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;}
+.card{background:var(--panel);border:1px solid var(--panel-line);padding:22px;display:flex;flex-direction:column;}
+.card h3{font-size:1.08rem;font-weight:600;margin-bottom:8px;}
+.card p{color:var(--muted);font-size:.92rem;margin-bottom:14px;}
+.card .more{margin-top:auto;font-size:.86rem;font-weight:600;color:var(--gold);}
+.card:hover{border-color:var(--gold-dim);}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+.step{background:var(--panel);border:1px solid var(--panel-line);padding:20px;}
+.step b{display:block;margin-bottom:6px;}
+.step span{color:var(--muted);font-size:.9rem;}
+article{padding:12px 0 56px;}
+article h2{font-family:'Fraunces',serif;font-size:1.45rem;margin:34px 0 10px;}
+article p{margin-bottom:14px;color:#d9dde2;}
+article ul{margin:0 0 16px 22px;color:#d9dde2;}
+article li{margin-bottom:6px;}
+article .byline{color:var(--muted);font-size:.85rem;margin-bottom:24px;}
+article .lead{font-size:1.1rem;color:var(--text);}
+.related{background:var(--panel);border:1px solid var(--panel-line);padding:22px;margin-top:36px;}
+.related h2{margin-top:0;font-size:1.2rem;}
+.related a{color:var(--gold);}
+.legal h2{font-family:'Fraunces',serif;font-size:1.5rem;margin:40px 0 12px;}
+.legal h3{font-size:1.05rem;margin:22px 0 8px;}
+.legal p,.legal li{color:#d9dde2;margin-bottom:12px;}
+.legal ul{margin-left:22px;}
+.legal a{color:var(--gold);}
+footer{border-top:1px solid var(--panel-line);padding:44px 0;text-align:center;color:var(--muted);font-size:.86rem;}
+footer .wrap>*{margin-bottom:12px;}
+footer a{margin:0 8px;}
+footer .logo{justify-content:center;}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a href="index.html" style="text-decoration:none;"><div class="logo"><img src="favicon.svg" alt="DealVault">DealVault</div></a>
-    <nav><a href="index.html">Deals</a><a href="https://blog.dealvault.us/">Guides</a><a href="index.html#alerts">Launch Status</a></nav>
+    <a href="index.html"><div class="logo"><img src="favicon.svg" alt="DealVault logo" width="30" height="30">DealVault</div></a>
+    <nav>
+      <a href="index.html#categories">Categories</a>
+      <a href="https://blog.dealvault.us/">Guides</a>
+      <a href="info.html">About</a>
+      <a href="info.html#contact">Contact</a>
+    </nav>
   </div>
 </header>
-<main>
-  <div class="wrap">
-    <h1 id="disclosure">Affiliate Status &amp; Disclosure</h1>
-    <div class="callout">
-      <p>Affiliate links are not yet active. DealVault does not currently earn commissions. Retailer product links and promotional automation are disabled.</p>
-    </div>
-    <p>If DealVault is approved for an affiliate program in the future, qualifying links will be clearly disclosed beside the promotional content before they are activated.</p>
-    <p>This never costs you anything extra. You pay the same price you would pay going directly to the retailer.</p>
-    <p>Retailers do not currently pay us to feature products, and no merchant can buy placement on this site. The examples shown are selected using the review criteria described below.</p>
-    <p>DealVault is an independent site. We are not affiliated with, endorsed by, or sponsored by eBay Inc. or any other retailer.</p>
 
-    <h2 id="about">About DealVault</h2>
-    <p>Most deal sites bury visitors in hundreds of listings a day. DealVault is building a smaller, curated shopping resource supported by practical guides about evaluating online discounts.</p>
+<main class="wrap narrow legal" style="padding:40px 24px 60px">
+  <h1 style="font-size:clamp(1.9rem,4.5vw,2.6rem)">About DealVault</h1>
+  <p>DealVault is an independent shopping guide run by Andrew, a solo publisher in the United States. Most deal sites bury visitors in hundreds of listings a day, many with inflated "original" prices. DealVault takes the opposite approach: fewer, better-checked deals and practical guides that show you how to judge a discount for yourself.</p>
+  <p>Our standard is simple. A deal has to be at least 40% below the price the item typically sells for, from a seller with a solid track record, with the condition, warranty and return policy clearly stated. We do not use countdown timers or pressure tactics.</p>
 
-    <h2 id="verification">How We Plan to Verify Discounts</h2>
-    <p>A seller can list any "was" price they like, so DealVault will not treat that number as verified on its own. Before live affiliate deal publishing is enabled, the workflow is intended to compare claimed pricing with available market or sold-price evidence and reject deals that do not meet the required checks.</p>
-    <p>The product cards currently displayed are examples of the planned service. Their retailer links are disabled, and their displayed prices should not be treated as current price verification. Once live links are activated after the relevant approvals, visitors should always confirm the final price and availability on the retailer's page.</p>
+  <h2 id="disclosure">Affiliate Disclosure</h2>
+  <p>DealVault is reader-supported. Some links on this site may be affiliate links. If you click one and make a purchase, DealVault may earn a commission from the retailer or affiliate network, at no extra cost to you. You pay the same price you would pay going to the retailer directly.</p>
+  <p>Any page that contains affiliate links says so clearly, near the top of the page and beside the links themselves. Commissions never decide whether a deal is featured: every deal has to meet the standard above, and no retailer or brand can pay for placement.</p>
+  <p>DealVault is an independent site. We are not owned by, affiliated with, endorsed by or sponsored by eBay Inc. or any other retailer or brand mentioned on this site. All product names and trademarks belong to their owners.</p>
 
-    <h2 id="sources">Stores We Pull From</h2>
-    <p>DealVault plans to publish selected offers from established retailers after the relevant affiliate approvals are received.</p>
-    <ul>
-      <li><strong>eBay</strong></li>
-      <li><strong>Walmart</strong> — planned</li>
-      <li><strong>Best Buy</strong> — planned</li>
-      <li><strong>The Home Depot</strong> — planned</li>
-      <li><strong>Lowe's</strong> — planned</li>
-      <li><strong>Target</strong> — planned</li>
-      <li><strong>Newegg</strong> — planned</li>
-      <li><strong>Wayfair</strong> — planned</li>
-    </ul>
+  <h2 id="privacy">Privacy Policy</h2>
+  <p><em>Last updated: November 30, 2026</em></p>
+  <p>This policy explains what information is collected when you visit dealvault.us and blog.dealvault.us (together, "DealVault"), and the choices you have.</p>
+  <h3>Information we collect</h3>
+  <p>DealVault has no user accounts, no sign-up forms and no email list, so we do not ask you for personal information. If you email us, we receive your email address and message and use them only to reply.</p>
+  <h3>Hosting and server logs</h3>
+  <p>DealVault is hosted by Vercel. Like most web hosts, Vercel automatically processes basic technical information when you visit, such as your IP address, browser type, device type, the pages you request and the time of your visit. This is used to deliver the site, keep it secure and diagnose problems.</p>
+  <h3>Third-party services</h3>
+  <p>Our pages load fonts from Google Fonts. When your browser requests these fonts, Google receives your IP address and basic browser information. Google's use of that information is covered by Google's own privacy policy.</p>
+  <h3>Cookies</h3>
+  <p>DealVault itself does not set advertising or tracking cookies, and we do not use third-party analytics or advertising pixels.</p>
+  <h3>Affiliate links and tracking technology</h3>
+  <p>When a page contains affiliate links, clicking one takes you to a retailer's site through a tracking link supplied by an affiliate network (for example, Awin) or a retailer's own affiliate program. The network or retailer may place cookies or use similar technology in your browser so that a resulting purchase can be credited to DealVault. Those cookies are set and controlled by the network or retailer, not by DealVault, and are governed by their privacy policies. We receive commission reports that do not identify you personally.</p>
+  <h3>Your choices and opting out</h3>
+  <ul>
+    <li>You can block or delete cookies at any time in your browser settings. This does not stop you from using DealVault or buying from any retailer.</li>
+    <li>You can use private or incognito browsing so that cookies are cleared when you close the window.</li>
+    <li>You can go directly to a retailer's website instead of clicking an affiliate link.</li>
+    <li>Many affiliate networks and retailers also offer their own opt-out options, described in their privacy policies.</li>
+  </ul>
+  <h3>Selling or sharing personal information</h3>
+  <p>We do not sell your personal information, and we do not share it for targeted advertising.</p>
+  <h3>Children</h3>
+  <p>DealVault is intended for adults and is not directed to children under 13. We do not knowingly collect information from children.</p>
+  <h3>Changes to this policy</h3>
+  <p>If we change how information is handled, we will update this page and the date above before the change takes effect.</p>
+  <h3>Contact</h3>
+  <p>Questions about privacy can be sent to <a href="mailto:hello@dealvault.us">hello@dealvault.us</a>.</p>
 
-    <h2 id="privacy">Privacy Policy</h2>
-    <p>Last updated: September 2026. We do not collect email addresses and do not operate a customer messaging or deal-alert subscription program.</p>
-    <p>Like most websites, basic technical information may be processed automatically, such as browser type, device type, and pages visited. Retailer product links and affiliate tracking codes are currently disabled. If affiliate tracking is enabled later, this policy will be updated before tracked links are activated.</p>
-    <p>You can disable or clear cookies at any time through your browser settings. Doing so will not affect your ability to use this site or to purchase from any retailer.</p>
+  <h2 id="terms">Terms of Use</h2>
+  <p>DealVault publishes general shopping information. Prices, availability and offers are set by retailers and can change at any time, so always confirm the final price, condition and terms on the retailer's site before you buy. DealVault is not the seller of any product mentioned here: we do not process payments, ship items or handle returns, and any order questions should go to the retailer. Our guides are offered as general information, not professional advice.</p>
 
-    <h2 id="contact">Contact</h2>
-    <p>Questions, a broken link, or a deal you think we should feature? Email us at <a href="mailto:dealvault.alerts@gmail.com">dealvault.alerts@gmail.com</a>. We aim to reply within a couple of business days.</p>
-    <p>We are not the seller. We do not process payments, ship items, or handle returns. Any order issues should go to the retailer directly.</p>
-  </div>
+  <h2 id="contact">Contact</h2>
+  <p>Questions, a broken link, or a deal you think we should look at? Email <a href="mailto:hello@dealvault.us">hello@dealvault.us</a>. We aim to reply within two business days.</p>
 </main>
 <footer>
   <div class="wrap">
-    <div style="margin-bottom:10px;">Affiliate links are not yet active. DealVault does not currently earn commissions. Retailer product links and promotional automation are disabled.</div>
-    <div>© 2026 DealVault</div>
+    <div class="logo"><img src="favicon.svg" alt="" width="30" height="30">DealVault</div>
+    <div>
+      <a href="info.html">About</a><a href="https://blog.dealvault.us/">Guides</a>
+      <a href="info.html#disclosure">Affiliate Disclosure</a>
+      <a href="info.html#privacy">Privacy Policy</a>
+      <a href="info.html#terms">Terms</a>
+      <a href="info.html#contact">Contact</a>
+    </div>
+    <div>DealVault is an independent publisher and is not owned by, endorsed by or sponsored by any retailer. Some pages may contain affiliate links; when they do, it is disclosed on the page. <a href="info.html#disclosure" style="margin:0;text-decoration:underline">Learn more</a>.</div>
+    <div>&copy; 2026 DealVault. All rights reserved.</div>
   </div>
 </footer>
 </body>
