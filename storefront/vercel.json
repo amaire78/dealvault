@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/README.md", "destination": "/", "permanent": false },
+    { "source": "/DEPLOYMENT.md", "destination": "/", "permanent": false }
+  ]
+}
