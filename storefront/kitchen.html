@@ -71,6 +71,26 @@ footer{border-top:1px solid var(--panel-line);padding:44px 0;text-align:center;c
 footer .wrap>*{margin-bottom:12px;}
 footer a{margin:0 8px;}
 footer .logo{justify-content:center;}
+
+.deals{padding:44px 0 8px;}
+.deals h2{font-family:'Fraunces',serif;font-size:1.6rem;margin-bottom:6px;}
+.deals .sub{color:var(--muted);font-size:.95rem;margin-bottom:22px;}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;}
+.deal{background:var(--panel);border:1px solid var(--panel-line);overflow:hidden;display:flex;flex-direction:column;}
+.deal .photo{width:100%;aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--panel-line);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;}
+.deal .photo img{width:100%;height:100%;object-fit:contain;background:#fff;}
+.deal .photo .tag{position:absolute;top:10px;left:10px;font-size:.7rem;color:var(--text);background:rgba(0,0,0,.6);border:1px solid var(--panel-line);padding:2px 8px;text-transform:uppercase;letter-spacing:.05em;z-index:2;}
+.deal .body{padding:20px;flex:1;display:flex;flex-direction:column;}
+.deal h3{font-size:1.02rem;font-weight:600;margin-bottom:8px;line-height:1.35;}
+.dial{font-family:'Roboto Mono',monospace;display:inline-block;align-self:flex-start;background:var(--gold);color:#14171c;font-weight:600;font-size:.8rem;padding:3px 9px;margin-bottom:14px;}
+.price{margin-bottom:8px;}
+.price .was{color:var(--muted);text-decoration:line-through;margin-right:8px;}
+.price .now{color:var(--gold);font-weight:600;font-size:1.1rem;}
+.meta{font-size:.8rem;color:var(--muted);margin-bottom:16px;}
+.deal .get{font-size:.85rem;font-weight:600;color:var(--gold);border-bottom:1px solid var(--gold-dim);padding-bottom:2px;align-self:flex-start;margin-top:auto;}
+.empty-card{grid-column:1/-1;text-align:center;padding:36px 20px;color:var(--muted);border:1px dashed var(--panel-line);}
+.empty-card .sub2{font-size:.85rem;margin-top:6px;}
+.dnote{color:var(--muted);font-size:.8rem;margin-top:14px;}
 </style>
 </head>
 <body>
@@ -95,6 +115,14 @@ footer .logo{justify-content:center;}
 </div></div></div>
 
 <main class="wrap narrow">
+<section class="deals" id="deals">
+  <h2>Live Kitchen deals</h2>
+  <p class="sub">Only deals at least 40% below what the item really sells for.</p>
+  <div class="dgrid">
+  <div class="empty-card"><p>No deals meet our 40% threshold in Kitchen yet.</p><p class="sub2">Check back soon &mdash; we add a deal only after checking that it meets our standards.</p></div>
+  </div>
+  
+</section>
 <article>
   <div class="kicker" style="margin-top:40px">Kitchen buying guide</div>
   <h1 style="font-size:clamp(1.9rem,4.5vw,2.7rem)">Kitchen Deals: Small Appliances, Cookware Sets and Refurbished Machines</h1>
