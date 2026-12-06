@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-06",
+  "rules": "Only deals checked on the store's own page: in stock, sold by the store, at least 40% below what the item really sells for, no inflated was-prices, no eBay. Publer posts a deal only on a day its 'checked' date is today (America/Chicago).",
+  "deals": [
+    {
+      "id": "hd-ryobi-pbp003sb30sr",
+      "name": "RYOBI ONE+ 18V 2.0 Ah High Performance Battery (30th Anniversary)",
+      "category": "tools",
+      "store": "The Home Depot",
+      "now": "29.97",
+      "was": "89.00",
+      "pct": 66,
+      "note": "Sold by The Home Depot. Ryobi's own site lists this battery at $49.97, so this is 40% under the maker's current price too.",
+      "url": "https://www.homedepot.com/p/RYOBI-ONE-18V-2-0-Ah-Lithium-Battery-30th-Anniversary-PBP003SB30SR/341861766",
+      "img": "https://images.thdstatic.com/productImages/b8eadc18-744d-440d-8a1c-5b78cf579b87/svn/ryobi-power-tool-batteries-pbp003sb30sr-64_1000.jpg",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "hd-hah-26hd76002",
+      "name": "Home Accents Holiday 7.5 ft Summit Twinkling Pine Pre-Lit LED Christmas Tree",
+      "category": "other",
+      "store": "The Home Depot",
+      "now": "99.00",
+      "was": "199.00",
+      "pct": 50,
+      "note": "Sold by The Home Depot. Free delivery was showing when we checked.",
+      "url": "https://www.homedepot.com/p/Home-Accents-Holiday-7-5-ft-Summit-Twinkling-Pine-LED-Pre-Lit-Tree-T12-26HD76002/340096199",
+      "img": "https://images.thdstatic.com/productImages/93fa5621-846a-4d8a-a9f3-ba671a617ed0/svn/home-accents-holiday-pre-lit-christmas-trees-26hd76002-64_1000.jpg",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "hd-hah-23pg80016",
+      "name": "Home Accents Holiday 24 in. Wesley Pine Pre-Lit LED Wreaths (4-Pack)",
+      "category": "other",
+      "store": "The Home Depot",
+      "now": "49.98",
+      "was": "99.00",
+      "pct": 50,
+      "note": "Sold by The Home Depot. Four lighted wreaths, about $12.50 each.",
+      "url": "https://www.homedepot.com/p/Home-Accents-Holiday-24-in-Wesley-Long-Needle-Pine-LED-Pre-Lit-Artificial-Christmas-Wreath-4-Pack-23PG80016/325038118",
+      "img": "https://images.thdstatic.com/productImages/2f9aa1b2-c064-45ad-9066-24bb343d9878/svn/home-accents-holiday-christmas-wreaths-23pg80016-64_1000.jpg",
+      "checked": "2026-12-06"
+    }
+  ]
+}

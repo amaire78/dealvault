@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Render storefront/deals.json into the deal sections of the storefront pages.
+
+How to add or remove a deal:
+  1. Edit storefront/deals.json (add, update 'checked', or delete an entry).
+  2. Run: python3 scripts/render_deals.py
+  3. Commit and push to main (Vercel deploys it).
+Publer reads https://www.dealvault.us/deals.json and posts only deals whose
+'checked' date is today (Chicago time).
+"""
+import html, json, pathlib, re, datetime
+ROOT = pathlib.Path(__file__).resolve().parent.parent / 'storefront'
+CATS = {'tools': ('tools.html', 'Tools'), 'electronics': ('electronics.html', 'Electronics'),
+        'home-improvement': ('home-improvement.html', 'Home Improvement'), 'kitchen': ('kitchen.html', 'Kitchen'),
+        'outdoor': ('outdoor.html', 'Outdoor &amp; Camping'), 'other': ('other.html', 'Other')}
+START, END = '<!-- DEALS:START -->', '<!-- DEALS:END -->'
+NOTE = '<p class="dnote">These are plain links to the store. DealVault earns nothing from them. Store prices change often, so confirm the price on the store&rsquo;s page before you buy.</p>'
+e = lambda s: html.escape(str(s), quote=True)
+
+def fmt_date(d):
+    dt = datetime.date.fromisoformat(d)
+    return f"{dt.strftime('%b')} {dt.day}, {dt.year}"
+
+def card(d):
+    tag = CATS[d['category']][1]
+    return (f'  <div class="deal"><div class="photo"><img src="{e(d["img"])}" alt="{e(d["name"])}" loading="lazy"><span class="tag">{tag}</span></div>\n'
+            f'  <div class="body"><span class="dial">-{int(d["pct"])}%</span><h3>{e(d["name"])}</h3>'
+            f'<div class="price"><span class="was">${e(d["was"])}</span><span class="now">${e(d["now"])}</span></div>'
+            f'<div class="meta">{e(d["note"])} Price checked on the store&rsquo;s own page {fmt_date(d["checked"])}.</div>'
+            f'<a class="get" href="{e(d["url"])}" target="_blank" rel="nofollow noopener">See it at {e(d["store"])} &rarr;</a></div></div>')
+
+def empty(name):
+    return (f'  <div class="empty-card"><p>No deals meet our 40% threshold in {name} yet.</p>'
+            '<p class="sub2">Check back soon &mdash; we add a deal only after checking that it meets our standards.</p></div>')
+
+def replace(path, block):
+    h = path.read_text()
+    assert h.count(START) == 1 and h.count(END) == 1, path
+    h = re.sub(re.escape(START) + r'.*?' + re.escape(END), START + '\n' + block + END, h, flags=re.S)
+    path.write_text(h)
+
+def main():
+    data = json.loads((ROOT / 'deals.json').read_text())
+    deals = data['deals']
+    for d in deals:
+        assert d['category'] in CATS and int(d['pct']) >= 40 and 'ebay' not in d['url'].lower(), d['id']
+    if deals:
+        inner = '\n'.join(card(d) for d in deals)
+        replace(ROOT / 'index.html', f'''<section class="deals" id="deals"><div class="wrap">
+  <h2>Today&rsquo;s verified deals</h2>
+  <p class="sub">Each one is at least 40% off, in stock, and sold by the store itself. We also checked that the &ldquo;was&rdquo; price is not inflated.</p>
+  <div class="dgrid">
+{inner}
+  </div>
+  {NOTE}
+</div></section>
+''')
+    else:
+        replace(ROOT / 'index.html', '')
+    for key, (fname, name) in CATS.items():
+        items = [d for d in deals if d['category'] == key]
+        inner = '\n'.join(card(d) for d in items) if items else empty(name)
+        replace(ROOT / fname, f'''<section class="deals" id="deals">
+  <h2>Live {name} deals</h2>
+  <p class="sub">Only deals at least 40% below what the item really sells for.</p>
+  <div class="dgrid">
+{inner}
+  </div>
+  {NOTE if items else ''}
+</section>
+''')
+    print(f'rendered {len(deals)} deals')
+
+if __name__ == '__main__':
+    main()
