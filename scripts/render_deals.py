@@ -101,6 +101,8 @@ def main():
     for d in deals:
         assert d['category'] in CATS and int(d['pct']) >= 40 and round(100*(1-float(d['now'])/float(d['was']))) >= 40 and 'ebay' not in d['url'].lower(), d['id']
         assert d['url'].startswith('https://'), d['id']
+    for d in deals:
+        d.setdefault('added', d['checked'])  # first day the deal went live; Publer posts new deals that day
     assign_short(deals)
     (ROOT / 'deals.json').write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
     write_redirects(deals)
