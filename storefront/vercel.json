@@ -94,6 +94,26 @@
       "source": "/tuvak",
       "destination": "https://www.burton.com/en-us/products/mens-burton-ak-tuvak-gore-tex-c-knit-3l-jacket-2408311-o",
       "permanent": false
+    },
+    {
+      "source": "/vistrilogy",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fvistrilogy-4-6-person-see-through-deer-turkey-hunting-ground-blinds-1",
+      "permanent": false
+    },
+    {
+      "source": "/optiguard360",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Foptiguard360-see-through-low-hub-3-person-wide-bottom-ground-blind-deer-hunting",
+      "permanent": false
+    },
+    {
+      "source": "/deepwade",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fbreathable-zip-up-mens-duck-hunting-waders",
+      "permanent": false
+    },
+    {
+      "source": "/pathlight",
+      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Foutdoor-3cct-pathway-light",
+      "permanent": false
     }
   ]
 }

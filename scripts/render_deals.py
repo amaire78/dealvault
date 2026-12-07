@@ -21,6 +21,10 @@ CATS = {'tools': ('tools.html', 'Tools'), 'electronics': ('electronics.html', 'E
         'outdoor': ('outdoor.html', 'Outdoor &amp; Camping'), 'clothing': ('clothing.html', 'Clothing'), 'other': ('other.html', 'Other')}
 START, END = '<!-- DEALS:START -->', '<!-- DEALS:END -->'
 NOTE = '<p class="dnote">These are plain links to the store. DealVault earns nothing from them. Store prices change often, so confirm the price on the store&rsquo;s page before you buy.</p>'
+NOTE_AFF = '<p class="dnote">Most of these are plain links to the store. Deals marked &ldquo;Affiliate link&rdquo; may earn DealVault a small commission if you buy, at no extra cost to you. Store prices change often, so confirm the price on the store&rsquo;s page before you buy.</p>'
+AWIN = 'https://www.awin1.com/cread.php?'
+link = lambda d: d.get('aff_url') or d['url']
+note_for = lambda items: NOTE_AFF if any(d.get('aff_url') for d in items) else NOTE
 e = lambda s: html.escape(str(s), quote=True)
 VERCEL = ROOT / 'vercel.json'
 FIXED_REDIRECTS = [
@@ -66,7 +70,7 @@ def assign_short(deals):
 def write_redirects(deals):
     reds = list(FIXED_REDIRECTS)
     for d in deals:
-        reds.append({'source': '/' + d['short'], 'destination': d['url'], 'permanent': False})
+        reds.append({'source': '/' + d['short'], 'destination': link(d), 'permanent': False})
     conf = json.loads(VERCEL.read_text()) if VERCEL.exists() else {}
     conf['redirects'] = reds
     VERCEL.write_text(json.dumps(conf, indent=2) + '\n')
@@ -83,7 +87,9 @@ def card(d):
             f'  <div class="body"><span class="dial">-{int(d["pct"])}%</span><h3>{e(d["name"])}</h3>'
             f'<div class="price"><span class="was">${e(d["was"])}</span><span class="now">${e(d["now"])}</span></div>'
             f'<div class="meta">{e(d["note"])} Price checked on the store&rsquo;s own page {fmt_date(d["checked"])}.</div>'
-            f'<a class="get" href="{e(d["url"])}" target="_blank" rel="nofollow noopener">See it at {e(d["store"])} &rarr;</a></div></div>')
+            f'<a class="get" href="{e(link(d))}" target="_blank" rel="{"sponsored " if d.get("aff_url") else ""}nofollow noopener">See it at {e(d["store"])} &rarr;</a>'
+            + ('<div class="meta">Affiliate link: DealVault may earn a commission.</div>' if d.get('aff_url') else '')
+            + '</div></div>')
 
 def empty(name):
     return (f'  <div class="empty-card"><p>No deals meet our 40% threshold in {name} yet.</p>'
@@ -101,6 +107,10 @@ def main():
     for d in deals:
         assert d['category'] in CATS and int(d['pct']) >= 40 and round(100*(1-float(d['now'])/float(d['was']))) >= 40 and 'ebay' not in d['url'].lower(), d['id']
         assert d['url'].startswith('https://'), d['id']
+        if d.get('aff_url'):  # Awin deep link must point at the same store page the daily check reads
+            from urllib.parse import urlparse, parse_qs
+            q = parse_qs(urlparse(d['aff_url']).query)
+            assert d['aff_url'].startswith(AWIN) and q.get('awinaffid') == ['3031289'] and q.get('ued') == [d['url']], d['id']
     for d in deals:
         d.setdefault('added', d['checked'])  # first day the deal went live; Publer posts new deals that day
     assign_short(deals)
@@ -114,7 +124,7 @@ def main():
   <div class="dgrid">
 {inner}
   </div>
-  {NOTE}
+  {note_for(deals)}
 </div></section>
 ''')
     else:
@@ -128,7 +138,7 @@ def main():
   <div class="dgrid">
 {inner}
   </div>
-  {NOTE if items else ''}
+  {note_for(items) if items else ''}
 </section>
 ''')
     print(f'rendered {len(deals)} deals')
