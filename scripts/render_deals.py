@@ -7,6 +7,12 @@ How to add or remove a deal:
   3. Commit and push to main (Vercel deploys it).
 Publer reads https://www.dealvault.us/deals.json and posts only deals whose
 'checked' date is today (Chicago time).
+
+Short links: every deal gets a 'short' name (for example 'ryobi'), so
+dealvault.us/ryobi goes straight to that deal's store page. If a deal has no
+'short', this script picks one from the first words of its name and saves it
+into deals.json. The links are written into storefront/vercel.json. A short
+link for a removed deal shows the 404 page, which points to today's deals.
 """
 import html, json, pathlib, re, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'storefront'
@@ -16,6 +22,53 @@ CATS = {'tools': ('tools.html', 'Tools'), 'electronics': ('electronics.html', 'E
 START, END = '<!-- DEALS:START -->', '<!-- DEALS:END -->'
 NOTE = '<p class="dnote">These are plain links to the store. DealVault earns nothing from them. Store prices change often, so confirm the price on the store&rsquo;s page before you buy.</p>'
 e = lambda s: html.escape(str(s), quote=True)
+VERCEL = ROOT / 'vercel.json'
+FIXED_REDIRECTS = [
+    {'source': '/README.md', 'destination': '/', 'permanent': False},
+    {'source': '/DEPLOYMENT.md', 'destination': '/', 'permanent': False},
+]
+
+def reserved_names():
+    names = {'img', 'blog', 'deals', 'index', 'api', 'd', 'go', '404'}
+    for f in ROOT.iterdir():
+        names.add(f.stem.lower()); names.add(f.name.lower())
+    return names
+
+def clean(w):
+    return re.sub(r'[^a-z0-9]', '', w.lower())
+
+def assign_short(deals):
+    taken = reserved_names()
+    used = set()
+    for d in deals:
+        s = clean(d.get('short', ''))
+        if s:
+            assert s not in taken and s not in used, f"short name '{s}' clashes ({d['id']})"
+            d['short'] = s; used.add(s)
+    for d in deals:
+        if d.get('short'):
+            continue
+        words = [clean(w) for w in d['name'].split()]
+        words = [w for w in words if w and not w.isdigit()]
+        cand = None
+        for n in range(1, min(3, len(words)) + 1):
+            c = ''.join(words[:n])[:20]
+            if c and c not in taken and c not in used:
+                cand = c; break
+        if not cand:
+            base = (words[0] if words else 'deal')[:16]; i = 2
+            while f'{base}{i}' in taken or f'{base}{i}' in used:
+                i += 1
+            cand = f'{base}{i}'
+        d['short'] = cand; used.add(cand)
+
+def write_redirects(deals):
+    reds = list(FIXED_REDIRECTS)
+    for d in deals:
+        reds.append({'source': '/' + d['short'], 'destination': d['url'], 'permanent': False})
+    conf = json.loads(VERCEL.read_text()) if VERCEL.exists() else {}
+    conf['redirects'] = reds
+    VERCEL.write_text(json.dumps(conf, indent=2) + '\n')
 
 def fmt_date(d):
     dt = datetime.date.fromisoformat(d)
@@ -46,6 +99,10 @@ def main():
     deals = data['deals']
     for d in deals:
         assert d['category'] in CATS and int(d['pct']) >= 40 and round(100*(1-float(d['now'])/float(d['was']))) >= 40 and 'ebay' not in d['url'].lower(), d['id']
+        assert d['url'].startswith('https://'), d['id']
+    assign_short(deals)
+    (ROOT / 'deals.json').write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+    write_redirects(deals)
     if deals:
         inner = '\n'.join(card(d) for d in deals)
         replace(ROOT / 'index.html', f'''<section class="deals" id="deals"><div class="wrap">

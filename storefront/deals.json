@@ -13,7 +13,8 @@
       "note": "Sold by The Home Depot. Ryobi's own site lists this battery at $49.97, so this is 40% under the maker's current price too.",
       "url": "https://www.homedepot.com/p/RYOBI-ONE-18V-2-0-Ah-Lithium-Battery-30th-Anniversary-PBP003SB30SR/341861766",
       "img": "https://images.thdstatic.com/productImages/b8eadc18-744d-440d-8a1c-5b78cf579b87/svn/ryobi-power-tool-batteries-pbp003sb30sr-64_1000.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "ryobi"
     },
     {
       "id": "hd-hah-26hd76002",
@@ -26,7 +27,8 @@
       "note": "Sold by The Home Depot. Free delivery was showing when we checked.",
       "url": "https://www.homedepot.com/p/Home-Accents-Holiday-7-5-ft-Summit-Twinkling-Pine-LED-Pre-Lit-Tree-T12-26HD76002/340096199",
       "img": "https://images.thdstatic.com/productImages/93fa5621-846a-4d8a-a9f3-ba671a617ed0/svn/home-accents-holiday-pre-lit-christmas-trees-26hd76002-64_1000.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "xmastree"
     },
     {
       "id": "hd-hah-23pg80016",
@@ -39,7 +41,8 @@
       "note": "Sold by The Home Depot. Four lighted wreaths, about $12.50 each.",
       "url": "https://www.homedepot.com/p/Home-Accents-Holiday-24-in-Wesley-Long-Needle-Pine-LED-Pre-Lit-Artificial-Christmas-Wreath-4-Pack-23PG80016/325038118",
       "img": "https://images.thdstatic.com/productImages/2f9aa1b2-c064-45ad-9066-24bb343d9878/svn/home-accents-holiday-christmas-wreaths-23pg80016-64_1000.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "wreaths"
     },
     {
       "id": "tgt-ninja-dz090gy",
@@ -52,7 +55,8 @@
       "note": "Sold by Target, regular price $179.99 on Target's page. Store pickup and delivery were showing.",
       "url": "https://www.target.com/p/ninja-foodi-dz090gy-6qt-2-basket-air-fryer-gray/-/A-94646347",
       "img": "https://www.dealvault.us/img/tgt-ninja-dz090gy.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "ninjafryer"
     },
     {
       "id": "tgt-cuisinart-ctoa122",
@@ -65,7 +69,8 @@
       "note": "Sold by Target, regular price $229.99 on Target's page.",
       "url": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
       "img": "https://www.dealvault.us/img/tgt-cuisinart-ctoa122.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "cuisinart"
     },
     {
       "id": "tgt-kenmore-micro11",
@@ -78,7 +83,8 @@
       "note": "Sold by Target, regular price $99.99 on Target's page.",
       "url": "https://www.target.com/p/kenmore-1-1-cu-ft-microwave-oven/-/A-1011944557?preselect=88156869",
       "img": "https://www.dealvault.us/img/tgt-kenmore-micro11.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "microwave"
     },
     {
       "id": "tgt-gourmia-6qt",
@@ -91,7 +97,8 @@
       "note": "Sold by Target, regular price $69.99 on Target's page.",
       "url": "https://www.target.com/p/gourmia-6-qt-digital-window-air-fryer-with-12-presets-38-guided-cooking-black/-/A-89110863",
       "img": "https://www.dealvault.us/img/tgt-gourmia-6qt.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "gourmia"
     },
     {
       "id": "tgt-ninja-bn753",
@@ -104,7 +111,8 @@
       "note": "Sold by Target, regular price $169.99 on Target's page. Sale price is for online orders.",
       "url": "https://www.target.com/p/ninja-professional-plus-blender-duo-with-auto-iq-bn753tgt/-/A-82809464",
       "img": "https://www.dealvault.us/img/tgt-ninja-bn753.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "ninjablender"
     },
     {
       "id": "hd-dewalt-dccs623b",
@@ -117,7 +125,8 @@
       "note": "Sold by The Home Depot. Tool only: battery and charger not included.",
       "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-8-in-Brushless-Cordless-Battery-Powered-Mini-Pruning-Chainsaw-Tool-Only-DCCS623B/322138735",
       "img": "https://images.thdstatic.com/productImages/163bb645-7a7f-4bb9-9b58-585a77d9eac3/svn/dewalt-cordless-chainsaws-dccs623b-64_1000.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "dewalt"
     },
     {
       "id": "hd-gorilla-gmpxa18",
@@ -130,7 +139,8 @@
       "note": "Sold by The Home Depot. 300 lb load capacity.",
       "url": "https://www.homedepot.com/p/Gorilla-Ladders-18-ft-Reach-Aluminum-Multi-Position-Ladder-with-Tool-Hangers-300-lbs-Load-Capacity-Type-IA-Duty-Rating-GMPXA-18/330315133",
       "img": "https://images.thdstatic.com/productImages/0bc58ba4-bf20-49b7-a451-f5ca1af6f566/svn/gorilla-ladders-multi-position-ladders-gmpxa-18-64_1000.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "ladder"
     },
     {
       "id": "tgt-roku-stick-2025",
@@ -143,7 +153,8 @@
       "note": "Sold by Target, regular price $39.99 on Target's page.",
       "url": "https://www.target.com/p/roku-streaming-stick-2025-hd-roku-streaming-device-with-voice-remote-free-and-live-tv-access/-/A-94570936",
       "img": "https://www.dealvault.us/img/tgt-roku-stick-2025.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "roku"
     },
     {
       "id": "tgt-bose-qc-pink",
@@ -156,7 +167,8 @@
       "note": "Target Certified Refurbished, sold by Target with a 1-year warranty. Regular price $359.99 on Target's page. This price is for the Petal Pink color.",
       "url": "https://www.target.com/p/bose-quietcomfort-bluetooth-wireless-noise-cancelling-headphones/-/A-89799762?preselect=94630128",
       "img": "https://www.dealvault.us/img/tgt-bose-qc-pink.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "bose"
     },
     {
       "id": "tgt-beats-studio-pro",
@@ -169,7 +181,8 @@
       "note": "Sold by Target, regular price $349.99 on Target's page.",
       "url": "https://www.target.com/p/beats-studio-pro-bluetooth-wireless-headphones/-/A-89459966?preselect=94778650",
       "img": "https://www.dealvault.us/img/tgt-beats-studio-pro.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "beats"
     },
     {
       "id": "burton-cinder-hoodie-teal",
@@ -182,7 +195,8 @@
       "note": "Sold by Burton on its own sale page. Regular price $129.95 on Burton's page. Only sizes L and XL were in stock when checked.",
       "url": "https://www.burton.com/en-us/products/burton-cinder-fleece-pullover-hoodie-2383410-o",
       "img": "https://www.dealvault.us/img/burton-cinder-hoodie-teal.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "hoodie"
     },
     {
       "id": "burton-ak-upshift-womens",
@@ -195,7 +209,8 @@
       "note": "Sold by Burton on its own sale page. Regular price $484.95 on Burton's page. Sizes M to XXL in stock in several colors when checked.",
       "url": "https://www.burton.com/en-us/products/womens-burton-ak-upshift-gore-tex-2l-jacket-2128215-o",
       "img": "https://www.dealvault.us/img/burton-ak-upshift-womens.jpg",
-      "checked": "2026-12-06"
+      "checked": "2026-12-06",
+      "short": "burtonjacket"
     }
   ]
 }
