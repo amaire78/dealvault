@@ -23,7 +23,9 @@ def fmt_date(d):
 
 def card(d):
     tag = CATS[d['category']][1]
-    return (f'  <div class="deal"><div class="photo"><img src="{e(d["img"])}" alt="{e(d["name"])}" loading="lazy"><span class="tag">{tag}</span></div>\n'
+    photo = (f'<img src="{e(d["img"])}" alt="{e(d["name"])}" loading="lazy">' if d.get('img')
+             else f'<span class="nophoto">Photo on {e(d["store"])}&rsquo;s page</span>')
+    return (f'  <div class="deal"><div class="photo">{photo}<span class="tag">{tag}</span></div>\n'
             f'  <div class="body"><span class="dial">-{int(d["pct"])}%</span><h3>{e(d["name"])}</h3>'
             f'<div class="price"><span class="was">${e(d["was"])}</span><span class="now">${e(d["now"])}</span></div>'
             f'<div class="meta">{e(d["note"])} Price checked on the store&rsquo;s own page {fmt_date(d["checked"])}.</div>'
@@ -43,7 +45,7 @@ def main():
     data = json.loads((ROOT / 'deals.json').read_text())
     deals = data['deals']
     for d in deals:
-        assert d['category'] in CATS and int(d['pct']) >= 40 and 'ebay' not in d['url'].lower(), d['id']
+        assert d['category'] in CATS and int(d['pct']) >= 40 and round(100*(1-float(d['now'])/float(d['was']))) >= 40 and 'ebay' not in d['url'].lower(), d['id']
     if deals:
         inner = '\n'.join(card(d) for d in deals)
         replace(ROOT / 'index.html', f'''<section class="deals" id="deals"><div class="wrap">
