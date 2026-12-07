@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "rules": "Only deals checked on the store's own page: in stock, sold by the store, current price at least 40% below the regular price advertised on the store's or brand's own site (Andrew's rule, Dec 6 2026; how often it goes on sale doesn't matter), no eBay. Open-box or refurbished must say so in the name. Publer posts a deal only on a day its 'checked' date is today (America/Chicago) and only if it has a photo.",
   "deals": [
     {
@@ -13,7 +13,7 @@
       "note": "Sold by The Home Depot. Ryobi's own site lists this battery at $49.97, so this is 40% under the maker's current price too.",
       "url": "https://www.homedepot.com/p/RYOBI-ONE-18V-2-0-Ah-Lithium-Battery-30th-Anniversary-PBP003SB30SR/341861766",
       "img": "https://images.thdstatic.com/productImages/b8eadc18-744d-440d-8a1c-5b78cf579b87/svn/ryobi-power-tool-batteries-pbp003sb30sr-64_1000.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "ryobi"
     },
     {
@@ -27,22 +27,8 @@
       "note": "Sold by The Home Depot. Free delivery was showing when we checked.",
       "url": "https://www.homedepot.com/p/Home-Accents-Holiday-7-5-ft-Summit-Twinkling-Pine-LED-Pre-Lit-Tree-T12-26HD76002/340096199",
       "img": "https://images.thdstatic.com/productImages/93fa5621-846a-4d8a-a9f3-ba671a617ed0/svn/home-accents-holiday-pre-lit-christmas-trees-26hd76002-64_1000.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "xmastree"
-    },
-    {
-      "id": "hd-hah-23pg80016",
-      "name": "Home Accents Holiday 24 in. Wesley Pine Pre-Lit LED Wreaths (4-Pack)",
-      "category": "other",
-      "store": "The Home Depot",
-      "now": "49.98",
-      "was": "99.00",
-      "pct": 50,
-      "note": "Sold by The Home Depot. Four lighted wreaths, about $12.50 each.",
-      "url": "https://www.homedepot.com/p/Home-Accents-Holiday-24-in-Wesley-Long-Needle-Pine-LED-Pre-Lit-Artificial-Christmas-Wreath-4-Pack-23PG80016/325038118",
-      "img": "https://images.thdstatic.com/productImages/2f9aa1b2-c064-45ad-9066-24bb343d9878/svn/home-accents-holiday-christmas-wreaths-23pg80016-64_1000.jpg",
-      "checked": "2026-12-06",
-      "short": "wreaths"
     },
     {
       "id": "tgt-ninja-dz090gy",
@@ -125,7 +111,7 @@
       "note": "Sold by The Home Depot. Tool only: battery and charger not included.",
       "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-8-in-Brushless-Cordless-Battery-Powered-Mini-Pruning-Chainsaw-Tool-Only-DCCS623B/322138735",
       "img": "https://images.thdstatic.com/productImages/163bb645-7a7f-4bb9-9b58-585a77d9eac3/svn/dewalt-cordless-chainsaws-dccs623b-64_1000.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "dewalt"
     },
     {
@@ -139,7 +125,7 @@
       "note": "Sold by The Home Depot. 300 lb load capacity.",
       "url": "https://www.homedepot.com/p/Gorilla-Ladders-18-ft-Reach-Aluminum-Multi-Position-Ladder-with-Tool-Hangers-300-lbs-Load-Capacity-Type-IA-Duty-Rating-GMPXA-18/330315133",
       "img": "https://images.thdstatic.com/productImages/0bc58ba4-bf20-49b7-a451-f5ca1af6f566/svn/gorilla-ladders-multi-position-ladders-gmpxa-18-64_1000.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "ladder"
     },
     {
@@ -195,7 +181,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $129.95 on Burton's page. Only sizes L and XL were in stock when checked.",
       "url": "https://www.burton.com/en-us/products/burton-cinder-fleece-pullover-hoodie-2383410-o",
       "img": "https://www.dealvault.us/img/burton-cinder-hoodie-teal.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "hoodie"
     },
     {
@@ -206,11 +192,53 @@
       "now": "242.48",
       "was": "484.95",
       "pct": 50,
-      "note": "Sold by Burton on its own sale page. Regular price $484.95 on Burton's page. Sizes M to XXL in stock in several colors when checked.",
+      "note": "Sold by Burton on its own sale page. Regular price $484.95 on Burton's page. Sizes M to XXL in stock in some colors when checked.",
       "url": "https://www.burton.com/en-us/products/womens-burton-ak-upshift-gore-tex-2l-jacket-2128215-o",
       "img": "https://www.dealvault.us/img/burton-ak-upshift-womens.jpg",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "short": "burtonjacket"
+    },
+    {
+      "id": "burton-cinder-pants-teal",
+      "name": "Burton Cinder Fleece Pants (Light Teal)",
+      "category": "clothing",
+      "store": "Burton",
+      "now": "64.98",
+      "was": "129.95",
+      "pct": 50,
+      "note": "Sold by Burton on its own sale page. Regular price $129.95 on Burton's page. Sizes M and L were in stock when checked. Matches the Cinder hoodie.",
+      "url": "https://www.burton.com/en-us/products/burton-cinder-fleece-pants-2384810-o",
+      "img": "https://www.dealvault.us/img/burton-cinder-pants-teal.jpg",
+      "checked": "2026-12-07",
+      "short": "cinder"
+    },
+    {
+      "id": "burton-smalls-kids-board",
+      "name": "Burton Smalls Flat Top Kids' Snowboard (Blue)",
+      "category": "outdoor",
+      "store": "Burton",
+      "now": "174.98",
+      "was": "349.95",
+      "pct": 50,
+      "note": "Sold by Burton on its own sale page. Regular price $349.95 on Burton's page. Board only, bindings not included. Sizes 125, 138 and 142 were in stock when checked.",
+      "url": "https://www.burton.com/en-us/products/kids-burton-smalls-flat-top-snowboard-2392310-o",
+      "img": "https://www.dealvault.us/img/burton-smalls-kids-board.jpg",
+      "checked": "2026-12-07",
+      "short": "smalls"
+    },
+    {
+      "id": "burton-tuvak-jacket-mens",
+      "name": "Burton [ak] Tuvak GORE-TEX 3L Men's Shell Jacket (Sage Dot Camo)",
+      "category": "clothing",
+      "store": "Burton",
+      "now": "434.98",
+      "was": "869.95",
+      "pct": 50,
+      "note": "Sold by Burton on its own sale page. Regular price $869.95 on Burton's page. A light, packable waterproof shell. Every size from XS to XXL was in stock when checked.",
+      "url": "https://www.burton.com/en-us/products/mens-burton-ak-tuvak-gore-tex-c-knit-3l-jacket-2408311-o",
+      "img": "https://www.dealvault.us/img/burton-tuvak-jacket-mens.jpg",
+      "checked": "2026-12-07",
+      "short": "tuvak"
     }
   ]
 }

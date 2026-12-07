@@ -48,8 +48,9 @@ def assign_short(deals):
     for d in deals:
         if d.get('short'):
             continue
+        store_words = {clean(w) for w in d.get('store', '').split()}
         words = [clean(w) for w in d['name'].split()]
-        words = [w for w in words if w and not w.isdigit()]
+        words = [w for w in words if len(w) >= 3 and not w.isdigit() and w not in store_words]
         cand = None
         for n in range(1, min(3, len(words)) + 1):
             c = ''.join(words[:n])[:20]

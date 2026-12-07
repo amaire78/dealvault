@@ -21,11 +21,6 @@
       "permanent": false
     },
     {
-      "source": "/wreaths",
-      "destination": "https://www.homedepot.com/p/Home-Accents-Holiday-24-in-Wesley-Long-Needle-Pine-LED-Pre-Lit-Artificial-Christmas-Wreath-4-Pack-23PG80016/325038118",
-      "permanent": false
-    },
-    {
       "source": "/ninjafryer",
       "destination": "https://www.target.com/p/ninja-foodi-dz090gy-6qt-2-basket-air-fryer-gray/-/A-94646347",
       "permanent": false
@@ -83,6 +78,21 @@
     {
       "source": "/burtonjacket",
       "destination": "https://www.burton.com/en-us/products/womens-burton-ak-upshift-gore-tex-2l-jacket-2128215-o",
+      "permanent": false
+    },
+    {
+      "source": "/cinder",
+      "destination": "https://www.burton.com/en-us/products/burton-cinder-fleece-pants-2384810-o",
+      "permanent": false
+    },
+    {
+      "source": "/smalls",
+      "destination": "https://www.burton.com/en-us/products/kids-burton-smalls-flat-top-snowboard-2392310-o",
+      "permanent": false
+    },
+    {
+      "source": "/tuvak",
+      "destination": "https://www.burton.com/en-us/products/mens-burton-ak-tuvak-gore-tex-c-knit-3l-jacket-2408311-o",
       "permanent": false
     }
   ]
