@@ -12,7 +12,7 @@ import html, json, pathlib, re, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'storefront'
 CATS = {'tools': ('tools.html', 'Tools'), 'electronics': ('electronics.html', 'Electronics'),
         'home-improvement': ('home-improvement.html', 'Home Improvement'), 'kitchen': ('kitchen.html', 'Kitchen'),
-        'outdoor': ('outdoor.html', 'Outdoor &amp; Camping'), 'other': ('other.html', 'Other')}
+        'outdoor': ('outdoor.html', 'Outdoor &amp; Camping'), 'clothing': ('clothing.html', 'Clothing'), 'other': ('other.html', 'Other')}
 START, END = '<!-- DEALS:START -->', '<!-- DEALS:END -->'
 NOTE = '<p class="dnote">These are plain links to the store. DealVault earns nothing from them. Store prices change often, so confirm the price on the store&rsquo;s page before you buy.</p>'
 e = lambda s: html.escape(str(s), quote=True)
