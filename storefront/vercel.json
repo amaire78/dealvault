@@ -111,11 +111,6 @@
       "permanent": false
     },
     {
-      "source": "/pathlight",
-      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Foutdoor-3cct-pathway-light",
-      "permanent": false
-    },
-    {
       "source": "/walnutdumbbells",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fluxury-black-walnut-solid-wood-dumbbell-set-ac00701",
       "permanent": false
@@ -128,6 +123,21 @@
     {
       "source": "/neonframe",
       "destination": "https://www.awin1.com/cread.php?awinmid=118701&awinaffid=3031289&ued=https%3A%2F%2Fwww.apolosign.com%2Fproducts%2Fapolosign-10-1-inch-neon-digital-photo-frame",
+      "permanent": false
+    },
+    {
+      "source": "/pilatesbangles",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fweighted-pilates-bangles-adjustable-ankle-and-wrist-weights",
+      "permanent": false
+    },
+    {
+      "source": "/corkroller",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-roller-ring-personalhour-signature-ac00501",
+      "permanent": false
+    },
+    {
+      "source": "/velvettop",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-burgundy-velvet-babydoll-tops-cicybell-j7k322jh",
       "permanent": false
     }
   ]
