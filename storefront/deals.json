@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "rules": "Only deals checked on the store's own page: in stock, sold by the store, current price at least 40% below the regular price advertised on the store's or brand's own site (Andrew's rule, Dec 6 2026; how often it goes on sale doesn't matter), no eBay. Open-box or refurbished must say so in the name. Publer posts a deal only on a day its 'checked' date is today (America/Chicago) and only if it has a photo.",
   "deals": [
     {
@@ -320,6 +320,54 @@
       "checked": "2026-12-07",
       "added": "2026-12-07",
       "short": "pathlight"
+    },
+    {
+      "id": "personalhour-walnut-dumbbells",
+      "name": "PersonalHour Solid Black Walnut Wood Dumbbell Set (Set of 2)",
+      "category": "other",
+      "store": "PersonalHour",
+      "now": "95.00",
+      "was": "190.00",
+      "pct": 50,
+      "note": "Sold by PersonalHour on its own holiday sale. Regular price $190.00 on PersonalHour's page. A pair of solid walnut hand weights made for home Pilates and display. In stock when checked.",
+      "url": "https://personalhour.com/products/luxury-black-walnut-solid-wood-dumbbell-set-ac00701",
+      "short": "walnutdumbbells",
+      "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fluxury-black-walnut-solid-wood-dumbbell-set-ac00701",
+      "img": "https://www.dealvault.us/img/personalhour-walnut-dumbbells.jpg",
+      "checked": "2026-12-08",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "cicybell-stand-collar-blazer",
+      "name": "CICYBELL Women's Casual Stand Collar Blazer (Dark Khaki)",
+      "category": "clothing",
+      "store": "CICYBELL",
+      "now": "56.99",
+      "was": "114.99",
+      "pct": 50,
+      "note": "Sold by CICYBELL on its own site. Regular price $114.99 on CICYBELL's page. A tailored work blazer with an asymmetric button front, sizes XS to XXL. In stock when checked.",
+      "url": "https://cicybell.com/products/womens-dark-khaki-casual-stand-collar-blazer-cicybell-g3p858dk",
+      "short": "cicybellblazer",
+      "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-dark-khaki-casual-stand-collar-blazer-cicybell-g3p858dk",
+      "img": "https://www.dealvault.us/img/cicybell-stand-collar-blazer.jpg",
+      "checked": "2026-12-08",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "apolosign-neon-frame-10",
+      "name": "Apolosign 10.1\" Neon Light Digital Photo Frame",
+      "category": "electronics",
+      "store": "Apolosign",
+      "now": "59.00",
+      "was": "99.00",
+      "pct": 40,
+      "note": "Sold by Apolosign during its Christmas sale. Regular price $99.00 on Apolosign's page; the page shows $79 and takes $20 more off at checkout for $59. A Wi-Fi photo frame with a color-matching glow edge. In stock when checked.",
+      "url": "https://www.apolosign.com/products/apolosign-10-1-inch-neon-digital-photo-frame",
+      "short": "neonframe",
+      "aff_url": "https://www.awin1.com/cread.php?awinmid=118701&awinaffid=3031289&ued=https%3A%2F%2Fwww.apolosign.com%2Fproducts%2Fapolosign-10-1-inch-neon-digital-photo-frame",
+      "img": "https://www.dealvault.us/img/apolosign-neon-frame-10.jpg",
+      "checked": "2026-12-08",
+      "added": "2026-12-08"
     }
   ]
 }
