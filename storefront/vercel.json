@@ -139,6 +139,26 @@
       "source": "/velvettop",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-burgundy-velvet-babydoll-tops-cicybell-j7k322jh",
       "permanent": false
+    },
+    {
+      "source": "/barreljeans",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-light-blue-high-waisted-vintage-barrel-jeans-cicybell-n5z053qb",
+      "permanent": false
+    },
+    {
+      "source": "/suedetrousers",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-coffee-suede-high-waisted-leg-casual-trousers-cicy-bell-nx2722cf",
+      "permanent": false
+    },
+    {
+      "source": "/reformercare",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-reformer-care-bundle-clean-sanitize-and-protect-springs-wood-and-cushion-ac00511",
+      "permanent": false
+    },
+    {
+      "source": "/pilatesstarter",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-equipment-for-home-starter-bundle",
+      "permanent": false
     }
   ]
 }
