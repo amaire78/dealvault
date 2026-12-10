@@ -159,6 +159,26 @@
       "source": "/pilatesstarter",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-equipment-for-home-starter-bundle",
       "permanent": false
+    },
+    {
+      "source": "/navyjeans",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-navy-wide-leg-jeans-h5n924na",
+      "permanent": false
+    },
+    {
+      "source": "/knittop",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-coffee-long-sleeve-knit-tops-cicybell-m5a612cf",
+      "permanent": false
+    },
+    {
+      "source": "/fuzzyjacket",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-casual-oversized-lapel-jackets-cicybell-h5n815bs",
+      "permanent": false
+    },
+    {
+      "source": "/balancegift",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpersonalhour%25C2%25AE-moments-of-balance-a-wellness-gift-to-reconnect-with-yourself",
+      "permanent": false
     }
   ]
 }
