@@ -179,6 +179,21 @@
       "source": "/balancegift",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpersonalhour%25C2%25AE-moments-of-balance-a-wellness-gift-to-reconnect-with-yourself",
       "permanent": false
+    },
+    {
+      "source": "/blacksweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-half-sleeve-sweaters-cicybell-nx2597hs",
+      "permanent": false
+    },
+    {
+      "source": "/whitesweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-half-sleeve-sweaters-cicybell-nx2597bs",
+      "permanent": false
+    },
+    {
+      "source": "/rufflesweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-beige-ruffle-sleeve-cropped-sweaters-cicybell-g3p781ms",
+      "permanent": false
     }
   ]
 }
