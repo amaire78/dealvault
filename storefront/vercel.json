@@ -194,6 +194,16 @@
       "source": "/rufflesweater",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-beige-ruffle-sleeve-cropped-sweaters-cicybell-g3p781ms",
       "permanent": false
+    },
+    {
+      "source": "/tunicsweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-casual-long-sleeve-sweaters-cicybell-m7d637hs",
+      "permanent": false
+    },
+    {
+      "source": "/brownsweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-half-sleeve-sweaters-cicybell-nx2597br",
+      "permanent": false
     }
   ]
 }
