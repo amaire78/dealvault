@@ -31,11 +31,6 @@
       "permanent": false
     },
     {
-      "source": "/microwave",
-      "destination": "https://www.target.com/p/kenmore-1-1-cu-ft-microwave-oven/-/A-1011944557?preselect=88156869",
-      "permanent": false
-    },
-    {
       "source": "/gourmia",
       "destination": "https://www.target.com/p/gourmia-6-qt-digital-window-air-fryer-with-12-presets-38-guided-cooking-black/-/A-89110863",
       "permanent": false
@@ -203,6 +198,21 @@
     {
       "source": "/brownsweater",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-half-sleeve-sweaters-cicybell-nx2597br",
+      "permanent": false
+    },
+    {
+      "source": "/vis270",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2F50-off-hunting-blind-see-through-with-carrying-bag-2-3-person-pop-up-ground-blinds-270-degree",
+      "permanent": false
+    },
+    {
+      "source": "/vis360",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fvis-360-silent-4-full-panels-see-through-hunting-blind-with-carrying-bag",
+      "permanent": false
+    },
+    {
+      "source": "/foldmat",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Ffoldable-yoga-and-pilates-thick-mat-ac00778",
       "permanent": false
     }
   ]
