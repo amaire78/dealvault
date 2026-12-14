@@ -46,11 +46,6 @@
       "permanent": false
     },
     {
-      "source": "/ladder",
-      "destination": "https://www.homedepot.com/p/Gorilla-Ladders-18-ft-Reach-Aluminum-Multi-Position-Ladder-with-Tool-Hangers-300-lbs-Load-Capacity-Type-IA-Duty-Rating-GMPXA-18/330315133",
-      "permanent": false
-    },
-    {
       "source": "/roku",
       "destination": "https://www.target.com/p/roku-streaming-stick-2025-hd-roku-streaming-device-with-voice-remote-free-and-live-tv-access/-/A-94570936",
       "permanent": false
@@ -213,6 +208,21 @@
     {
       "source": "/foldmat",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Ffoldable-yoga-and-pilates-thick-mat-ac00778",
+      "permanent": false
+    },
+    {
+      "source": "/reformercushion",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fgel-infused-foam-cushion-for-pilates-reformers-comfortable-supportive-padding",
+      "permanent": false
+    },
+    {
+      "source": "/questwade",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fquestwade-elite-comfort-zip-waders",
+      "permanent": false
+    },
+    {
+      "source": "/optivue",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Foptivue-360-see-through-hunting-blind",
       "permanent": false
     }
   ]
