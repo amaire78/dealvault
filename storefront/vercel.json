@@ -224,6 +224,26 @@
       "source": "/optivue",
       "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Foptivue-360-see-through-hunting-blind",
       "permanent": false
+    },
+    {
+      "source": "/flipguard",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-flipguard-270-hunting-blind-see-through-blaze-orange-portable-3-4-person-weatherproof-pop-up-ground-blind-for-deer-with-big-flipping-door",
+      "permanent": false
+    },
+    {
+      "source": "/timberghost",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-timberghost-whitetail-hunting-suit",
+      "permanent": false
+    },
+    {
+      "source": "/heatedjacket",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-inferno-mens-camo-heated-hunting-jacket-with-battery-pack",
+      "permanent": false
+    },
+    {
+      "source": "/pathlight",
+      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Foutdoor-3cct-pathway-light",
+      "permanent": false
     }
   ]
 }
