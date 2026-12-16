@@ -91,11 +91,6 @@
       "permanent": false
     },
     {
-      "source": "/optiguard360",
-      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Foptiguard360-see-through-low-hub-3-person-wide-bottom-ground-blind-deer-hunting",
-      "permanent": false
-    },
-    {
       "source": "/deepwade",
       "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fbreathable-zip-up-mens-duck-hunting-waders",
       "permanent": false
@@ -243,6 +238,21 @@
     {
       "source": "/pathlight",
       "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Foutdoor-3cct-pathway-light",
+      "permanent": false
+    },
+    {
+      "source": "/colorpathlight",
+      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Frgbcw-aluminum-path-light-9407",
+      "permanent": false
+    },
+    {
+      "source": "/brasspathlights",
+      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Frgbcw-brass-path-lights-2408",
+      "permanent": false
+    },
+    {
+      "source": "/lanternlight",
+      "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Flow-voltage-5cct-path-light",
       "permanent": false
     }
   ]
