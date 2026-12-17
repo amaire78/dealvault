@@ -254,6 +254,21 @@
       "source": "/lanternlight",
       "destination": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Flow-voltage-5cct-path-light",
       "permanent": false
+    },
+    {
+      "source": "/suedejacket",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-navy-faux-suede-leather-jacket-cicybell-h9h450nb",
+      "permanent": false
+    },
+    {
+      "source": "/ruffletee",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-pink-ruffle-short-sleeve-t-shirt-cicybell-nx2593fs",
+      "permanent": false
+    },
+    {
+      "source": "/gripsocks",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fopen-top-ballerina-and-pilates-non-slip-socks",
+      "permanent": false
     }
   ]
 }
