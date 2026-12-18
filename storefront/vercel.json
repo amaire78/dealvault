@@ -92,7 +92,7 @@
     },
     {
       "source": "/deepwade",
-      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fbreathable-zip-up-mens-duck-hunting-waders",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Ftidewe-deepwade-zip-waders-duck-hunting-breathable-chest-wader",
       "permanent": false
     },
     {
@@ -268,6 +268,16 @@
     {
       "source": "/gripsocks",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fopen-top-ballerina-and-pilates-non-slip-socks",
+      "permanent": false
+    },
+    {
+      "source": "/greensweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-army-green-casual-long-sleeve-sweaters-cicybell-m7d637jl",
+      "permanent": false
+    },
+    {
+      "source": "/greyfurjacket",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-grey-casual-oversized-lapel-jackets-cicybell-h5n815gr",
       "permanent": false
     }
   ]
