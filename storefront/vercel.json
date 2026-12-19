@@ -279,6 +279,21 @@
       "source": "/greyfurjacket",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-grey-casual-oversized-lapel-jackets-cicybell-h5n815gr",
       "permanent": false
+    },
+    {
+      "source": "/ballchair",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-yoga-sitting-ball-chair",
+      "permanent": false
+    },
+    {
+      "source": "/matblocks",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpremium-pilates-and-yoga-mat-and-blocks",
+      "permanent": false
+    },
+    {
+      "source": "/rubbermat",
+      "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Frubber-yoga-mat-a-little-stronger-a-little-softer-1",
+      "permanent": false
     }
   ]
 }
