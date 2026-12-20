@@ -31,11 +31,6 @@
       "permanent": false
     },
     {
-      "source": "/gourmia",
-      "destination": "https://www.target.com/p/gourmia-6-qt-digital-window-air-fryer-with-12-presets-38-guided-cooking-black/-/A-89110863",
-      "permanent": false
-    },
-    {
       "source": "/ninjablender",
       "destination": "https://www.target.com/p/ninja-professional-plus-blender-duo-with-auto-iq-bn753tgt/-/A-82809464",
       "permanent": false
@@ -293,6 +288,21 @@
     {
       "source": "/rubbermat",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Frubber-yoga-mat-a-little-stronger-a-little-softer-1",
+      "permanent": false
+    },
+    {
+      "source": "/futuretrust",
+      "destination": "https://www.burton.com/en-us/products/burton-futuretrust-3l-jacket-2424110-o",
+      "permanent": false
+    },
+    {
+      "source": "/reservejacket",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-2l-insulated-stretch-jacket-3025810-o",
+      "permanent": false
+    },
+    {
+      "source": "/tuvakpants",
+      "destination": "https://www.burton.com/en-us/products/mens-burton-ak-tuvak-gore-tex-c-knit-3l-pants-2408711-o",
       "permanent": false
     }
   ]
