@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "rules": "Only deals checked on the store's own page: in stock, sold by the store, current price at least 40% below the regular price advertised on the store's or brand's own site (Andrew's rule, Dec 6 2026; how often it goes on sale doesn't matter), no eBay. Open-box or refurbished must say so in the name. Publer posts a deal only on a day its 'checked' date is today (America/Chicago) and only if it has a photo.",
   "deals": [
     {
@@ -13,7 +13,7 @@
       "note": "Sold by The Home Depot. Ryobi's own site lists this battery at $49.97, so this is 40% under the maker's current price too.",
       "url": "https://www.homedepot.com/p/RYOBI-ONE-18V-2-0-Ah-Lithium-Battery-30th-Anniversary-PBP003SB30SR/341861766",
       "img": "https://images.thdstatic.com/productImages/b8eadc18-744d-440d-8a1c-5b78cf579b87/svn/ryobi-power-tool-batteries-pbp003sb30sr-64_1000.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "ryobi",
       "added": "2026-12-06"
     },
@@ -28,7 +28,7 @@
       "note": "Sold by The Home Depot. Free delivery was showing when we checked.",
       "url": "https://www.homedepot.com/p/Home-Accents-Holiday-7-5-ft-Summit-Twinkling-Pine-LED-Pre-Lit-Tree-T12-26HD76002/340096199",
       "img": "https://images.thdstatic.com/productImages/93fa5621-846a-4d8a-a9f3-ba671a617ed0/svn/home-accents-holiday-pre-lit-christmas-trees-26hd76002-64_1000.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "xmastree",
       "added": "2026-12-06"
     },
@@ -43,7 +43,7 @@
       "note": "Sold by Target, regular price $179.99 on Target's page. Store pickup and delivery were showing.",
       "url": "https://www.target.com/p/ninja-foodi-dz090gy-6qt-2-basket-air-fryer-gray/-/A-94646347",
       "img": "https://www.dealvault.us/img/tgt-ninja-dz090gy.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "ninjafryer",
       "added": "2026-12-06"
     },
@@ -58,7 +58,7 @@
       "note": "Sold by Target, regular price $229.99 on Target's page.",
       "url": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
       "img": "https://www.dealvault.us/img/tgt-cuisinart-ctoa122.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "cuisinart",
       "added": "2026-12-06"
     },
@@ -73,7 +73,7 @@
       "note": "Sold by Target, regular price $169.99 on Target's page. Sale price is for online orders.",
       "url": "https://www.target.com/p/ninja-professional-plus-blender-duo-with-auto-iq-bn753tgt/-/A-82809464",
       "img": "https://www.dealvault.us/img/tgt-ninja-bn753.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "ninjablender",
       "added": "2026-12-06"
     },
@@ -88,7 +88,7 @@
       "note": "Sold by The Home Depot. Tool only: battery and charger not included.",
       "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-8-in-Brushless-Cordless-Battery-Powered-Mini-Pruning-Chainsaw-Tool-Only-DCCS623B/322138735",
       "img": "https://images.thdstatic.com/productImages/163bb645-7a7f-4bb9-9b58-585a77d9eac3/svn/dewalt-cordless-chainsaws-dccs623b-64_1000.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "dewalt",
       "added": "2026-12-06"
     },
@@ -103,7 +103,7 @@
       "note": "Sold by Target, regular price $39.99 on Target's page.",
       "url": "https://www.target.com/p/roku-streaming-stick-2025-hd-roku-streaming-device-with-voice-remote-free-and-live-tv-access/-/A-94570936",
       "img": "https://www.dealvault.us/img/tgt-roku-stick-2025.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "roku",
       "added": "2026-12-06"
     },
@@ -118,7 +118,7 @@
       "note": "Target Certified Refurbished, sold by Target with a 1-year warranty. Regular price $359.99 on Target's page. This price is for the Petal Pink color.",
       "url": "https://www.target.com/p/bose-quietcomfort-bluetooth-wireless-noise-cancelling-headphones/-/A-89799762?preselect=94630128",
       "img": "https://www.dealvault.us/img/tgt-bose-qc-pink.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "bose",
       "added": "2026-12-06"
     },
@@ -133,7 +133,7 @@
       "note": "Sold by Target, regular price $349.99 on Target's page.",
       "url": "https://www.target.com/p/beats-studio-pro-bluetooth-wireless-headphones/-/A-89459966?preselect=94778650",
       "img": "https://www.dealvault.us/img/tgt-beats-studio-pro.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "beats",
       "added": "2026-12-06"
     },
@@ -148,7 +148,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $129.95 on Burton's page. Only size L was in stock when checked.",
       "url": "https://www.burton.com/en-us/products/burton-cinder-fleece-pullover-hoodie-2383410-o",
       "img": "https://www.dealvault.us/img/burton-cinder-hoodie-teal.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "hoodie",
       "added": "2026-12-06"
     },
@@ -163,7 +163,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $484.95 on Burton's page. Sizes M to XL in stock in some colors when checked.",
       "url": "https://www.burton.com/en-us/products/womens-burton-ak-upshift-gore-tex-2l-jacket-2128215-o",
       "img": "https://www.dealvault.us/img/burton-ak-upshift-womens.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "burtonjacket",
       "added": "2026-12-06"
     },
@@ -178,7 +178,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $129.95 on Burton's page. Only size L was in stock when checked. Matches the Cinder hoodie.",
       "url": "https://www.burton.com/en-us/products/burton-cinder-fleece-pants-2384810-o",
       "img": "https://www.dealvault.us/img/burton-cinder-pants-teal.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "cinder",
       "added": "2026-12-07"
     },
@@ -193,7 +193,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $349.95 on Burton's page. Board only, bindings not included. Sizes 125 and 142 were in stock when checked.",
       "url": "https://www.burton.com/en-us/products/kids-burton-smalls-flat-top-snowboard-2392310-o",
       "img": "https://www.dealvault.us/img/burton-smalls-kids-board.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "smalls",
       "added": "2026-12-07"
     },
@@ -208,7 +208,7 @@
       "note": "Sold by Burton on its own sale page. Regular price $869.95 on Burton's page. A light, packable waterproof shell. Every size from XS to XXL was in stock when checked.",
       "url": "https://www.burton.com/en-us/products/mens-burton-ak-tuvak-gore-tex-c-knit-3l-jacket-2408311-o",
       "img": "https://www.dealvault.us/img/burton-tuvak-jacket-mens.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "short": "tuvak",
       "added": "2026-12-07"
     },
@@ -224,7 +224,7 @@
       "url": "https://www.tidewe.com/products/vistrilogy-4-6-person-see-through-deer-turkey-hunting-ground-blinds-1",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fvistrilogy-4-6-person-see-through-deer-turkey-hunting-ground-blinds-1",
       "img": "https://www.dealvault.us/img/tidewe-vistrilogy-blind.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-07",
       "short": "vistrilogy"
     },
@@ -240,7 +240,7 @@
       "url": "https://www.tidewe.com/products/tidewe-deepwade-zip-waders-duck-hunting-breathable-chest-wader",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Ftidewe-deepwade-zip-waders-duck-hunting-breathable-chest-wader",
       "img": "https://www.dealvault.us/img/tidewe-deepwade-waders.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-07",
       "short": "deepwade"
     },
@@ -257,7 +257,7 @@
       "short": "walnutdumbbells",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fluxury-black-walnut-solid-wood-dumbbell-set-ac00701",
       "img": "https://www.dealvault.us/img/personalhour-walnut-dumbbells.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -273,7 +273,7 @@
       "short": "cicybellblazer",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-dark-khaki-casual-stand-collar-blazer-cicybell-g3p858dk",
       "img": "https://www.dealvault.us/img/cicybell-stand-collar-blazer.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -289,7 +289,7 @@
       "short": "neonframe",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=118701&awinaffid=3031289&ued=https%3A%2F%2Fwww.apolosign.com%2Fproducts%2Fapolosign-10-1-inch-neon-digital-photo-frame",
       "img": "https://www.dealvault.us/img/apolosign-neon-frame-10.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -305,7 +305,7 @@
       "short": "pilatesbangles",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fweighted-pilates-bangles-adjustable-ankle-and-wrist-weights",
       "img": "https://www.dealvault.us/img/personalhour-weighted-bangles.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -321,7 +321,7 @@
       "short": "corkroller",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-roller-ring-personalhour-signature-ac00501",
       "img": "https://www.dealvault.us/img/personalhour-cork-roller.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -337,7 +337,7 @@
       "short": "velvettop",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-burgundy-velvet-babydoll-tops-cicybell-j7k322jh",
       "img": "https://www.dealvault.us/img/cicybell-velvet-babydoll-top.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-08"
     },
     {
@@ -353,7 +353,7 @@
       "short": "barreljeans",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-light-blue-high-waisted-vintage-barrel-jeans-cicybell-n5z053qb",
       "img": "https://www.dealvault.us/img/cicybell-barrel-jeans.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-09"
     },
     {
@@ -369,7 +369,7 @@
       "short": "suedetrousers",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-coffee-suede-high-waisted-leg-casual-trousers-cicy-bell-nx2722cf",
       "img": "https://www.dealvault.us/img/cicybell-suede-trousers.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-09"
     },
     {
@@ -385,7 +385,7 @@
       "short": "reformercare",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-reformer-care-bundle-clean-sanitize-and-protect-springs-wood-and-cushion-ac00511",
       "img": "https://www.dealvault.us/img/personalhour-reformer-care-kit.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-09"
     },
     {
@@ -401,7 +401,7 @@
       "short": "pilatesstarter",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-equipment-for-home-starter-bundle",
       "img": "https://www.dealvault.us/img/personalhour-home-starter-bundle.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-09"
     },
     {
@@ -417,7 +417,7 @@
       "short": "navyjeans",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-navy-wide-leg-jeans-h5n924na",
       "img": "https://www.dealvault.us/img/cicybell-navy-wide-leg-jeans.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-10"
     },
     {
@@ -433,7 +433,7 @@
       "short": "knittop",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-coffee-long-sleeve-knit-tops-cicybell-m5a612cf",
       "img": "https://www.dealvault.us/img/cicybell-coffee-knit-top.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-10"
     },
     {
@@ -449,7 +449,7 @@
       "short": "fuzzyjacket",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-casual-oversized-lapel-jackets-cicybell-h5n815bs",
       "img": "https://www.dealvault.us/img/cicybell-faux-fur-jacket.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-10"
     },
     {
@@ -465,7 +465,7 @@
       "short": "balancegift",
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpersonalhour%25C2%25AE-moments-of-balance-a-wellness-gift-to-reconnect-with-yourself",
       "img": "https://www.dealvault.us/img/personalhour-balance-gift-set.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-10"
     },
     {
@@ -481,7 +481,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-half-sleeve-sweaters-cicybell-nx2597hs",
       "img": "https://www.dealvault.us/img/cicybell-black-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-11"
     },
     {
@@ -497,7 +497,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-half-sleeve-sweaters-cicybell-nx2597bs",
       "img": "https://www.dealvault.us/img/cicybell-white-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-11"
     },
     {
@@ -513,7 +513,7 @@
       "pct": 51,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-beige-ruffle-sleeve-cropped-sweaters-cicybell-g3p781ms",
       "img": "https://www.dealvault.us/img/cicybell-ruffle-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-11"
     },
     {
@@ -529,7 +529,7 @@
       "pct": 56,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-casual-long-sleeve-sweaters-cicybell-m7d637hs",
       "img": "https://www.dealvault.us/img/cicybell-black-longsleeve-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-12"
     },
     {
@@ -545,7 +545,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-half-sleeve-sweaters-cicybell-nx2597br",
       "img": "https://www.dealvault.us/img/cicybell-brown-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-12"
     },
     {
@@ -561,7 +561,7 @@
       "pct": 61,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2F50-off-hunting-blind-see-through-with-carrying-bag-2-3-person-pop-up-ground-blinds-270-degree",
       "img": "https://www.dealvault.us/img/tidewe-vis270-blind.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-13"
     },
     {
@@ -577,7 +577,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fvis-360-silent-4-full-panels-see-through-hunting-blind-with-carrying-bag",
       "img": "https://www.dealvault.us/img/tidewe-vis360-blind.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-13"
     },
     {
@@ -593,7 +593,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Ffoldable-yoga-and-pilates-thick-mat-ac00778",
       "img": "https://www.dealvault.us/img/personalhour-foldable-mat.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-13"
     },
     {
@@ -609,7 +609,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fgel-infused-foam-cushion-for-pilates-reformers-comfortable-supportive-padding",
       "img": "https://www.dealvault.us/img/personalhour-reformer-cushion.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-14"
     },
     {
@@ -625,7 +625,7 @@
       "pct": 49,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fquestwade-elite-comfort-zip-waders",
       "img": "https://www.dealvault.us/img/tidewe-questwade-waders.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-14"
     },
     {
@@ -641,7 +641,7 @@
       "pct": 48,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Foptivue-360-see-through-hunting-blind",
       "img": "https://www.dealvault.us/img/tidewe-optivue-blind.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-14"
     },
     {
@@ -657,7 +657,7 @@
       "pct": 56,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-flipguard-270-hunting-blind-see-through-blaze-orange-portable-3-4-person-weatherproof-pop-up-ground-blind-for-deer-with-big-flipping-door",
       "img": "https://www.dealvault.us/img/tidewe-flipguard-blind.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-15"
     },
     {
@@ -673,7 +673,7 @@
       "pct": 56,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-timberghost-whitetail-hunting-suit",
       "img": "https://www.dealvault.us/img/tidewe-timberghost-suit.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-15"
     },
     {
@@ -689,7 +689,7 @@
       "pct": 71,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-inferno-mens-camo-heated-hunting-jacket-with-battery-pack",
       "img": "https://www.dealvault.us/img/tidewe-inferno-heated-jacket.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-15"
     },
     {
@@ -705,7 +705,7 @@
       "pct": 61,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Foutdoor-3cct-pathway-light",
       "img": "https://www.dealvault.us/img/gardenreet-path-light-9409.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-15"
     },
     {
@@ -721,7 +721,7 @@
       "pct": 45,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Frgbcw-aluminum-path-light-9407",
       "img": "https://www.dealvault.us/img/gardenreet-color-path-light-9407.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-16"
     },
     {
@@ -737,7 +737,7 @@
       "pct": 42,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Frgbcw-brass-path-lights-2408",
       "img": "https://www.dealvault.us/img/gardenreet-brass-path-lights-2408.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-16"
     },
     {
@@ -753,7 +753,7 @@
       "pct": 42,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=62217&awinaffid=3031289&ued=https%3A%2F%2Fwww.gardenreet.com%2Fproducts%2Flow-voltage-5cct-path-light",
       "img": "https://www.dealvault.us/img/gardenreet-lantern-path-light-9402.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-16"
     },
     {
@@ -769,7 +769,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-navy-faux-suede-leather-jacket-cicybell-h9h450nb",
       "img": "https://www.dealvault.us/img/cicybell-navy-suede-jacket.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-17"
     },
     {
@@ -785,7 +785,7 @@
       "pct": 48,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-pink-ruffle-short-sleeve-t-shirt-cicybell-nx2593fs",
       "img": "https://www.dealvault.us/img/cicybell-pink-ruffle-tee.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-17"
     },
     {
@@ -801,7 +801,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fopen-top-ballerina-and-pilates-non-slip-socks",
       "img": "https://www.dealvault.us/img/personalhour-grip-socks.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-17"
     },
     {
@@ -817,7 +817,7 @@
       "pct": 56,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-army-green-casual-long-sleeve-sweaters-cicybell-m7d637jl",
       "img": "https://www.dealvault.us/img/cicybell-green-longsleeve-sweater.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-18"
     },
     {
@@ -833,7 +833,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-grey-casual-oversized-lapel-jackets-cicybell-h5n815gr",
       "img": "https://www.dealvault.us/img/cicybell-grey-fur-jacket.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-18"
     },
     {
@@ -849,7 +849,7 @@
       "pct": 51,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpilates-yoga-sitting-ball-chair",
       "img": "https://www.dealvault.us/img/personalhour-ball-chair.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-19"
     },
     {
@@ -865,7 +865,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fpremium-pilates-and-yoga-mat-and-blocks",
       "img": "https://www.dealvault.us/img/personalhour-mat-blocks.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-19"
     },
     {
@@ -881,7 +881,7 @@
       "pct": 50,
       "aff_url": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Frubber-yoga-mat-a-little-stronger-a-little-softer-1",
       "img": "https://www.dealvault.us/img/personalhour-rubber-mat.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-19"
     },
     {
@@ -896,7 +896,7 @@
       "short": "futuretrust",
       "pct": 50,
       "img": "https://www.dealvault.us/img/burton-futuretrust-jacket.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-20"
     },
     {
@@ -911,7 +911,7 @@
       "short": "reservejacket",
       "pct": 50,
       "img": "https://www.dealvault.us/img/burton-reserve-insulated-womens.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-20"
     },
     {
@@ -926,7 +926,7 @@
       "short": "tuvakpants",
       "pct": 50,
       "img": "https://www.dealvault.us/img/burton-tuvak-pants-mens.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-20"
     },
     {
@@ -941,7 +941,7 @@
       "short": "insulator",
       "pct": 50,
       "img": "https://www.dealvault.us/img/burton-futuretrust-insulator.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-21"
     },
     {
@@ -951,13 +951,58 @@
       "store": "Burton",
       "now": "224.98",
       "was": "449.95",
-      "note": "Sold by Burton on its own sale page. Regular price $449.95 on Burton's page. A waterproof GORE-TEX pullover snow jacket with underarm vents and a snow skirt. Only sizes XS and M were in stock when checked.",
+      "note": "Sold by Burton on its own sale page. Regular price $449.95 on Burton's page. A waterproof GORE-TEX pullover snow jacket with underarm vents and a snow skirt. Only size XS was in stock when checked.",
       "url": "https://www.burton.com/en-us/products/mens-burton-ak-velocity-gore-tex-2l-anorak-jacket-1497919-o",
       "short": "velocity",
       "pct": 50,
       "img": "https://www.dealvault.us/img/burton-velocity-anorak-mens.jpg",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "added": "2026-12-21"
+    },
+    {
+      "id": "burton-kimmy-2l-anorak-womens",
+      "name": "Burton women's [ak] Kimmy GORE-TEX 2L anorak, 50% off",
+      "category": "clothing",
+      "store": "Burton",
+      "now": "224.98",
+      "was": "449.95",
+      "note": "Sold by Burton on its own sale page. Regular price $449.95 on Burton's page. A waterproof GORE-TEX pullover shell with a zip kangaroo pocket, underarm vents and an insulated phone pocket. Sizes XS to L in the printed color were in stock when checked.",
+      "url": "https://www.burton.com/en-us/products/womens-burton-ak-kimmy-gore-tex-2l-anorak-jacket-2128315-o",
+      "short": "kimmy",
+      "pct": 50,
+      "img": "https://www.dealvault.us/img/burton-kimmy-2l-anorak-womens.jpg",
+      "checked": "2026-12-22",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "burton-crown-fleece-womens",
+      "name": "Burton women's Crown weatherproof fleece hoodie, 50% off",
+      "category": "clothing",
+      "store": "Burton",
+      "now": "49.98",
+      "was": "99.95",
+      "note": "Sold by Burton on its own sale page. Regular price $99.95 on Burton's page. A water-repellent recycled fleece pullover hoodie with a kangaroo pocket and an inside phone pocket. Sizes S, M and L in the City Streets print were in stock when checked.",
+      "url": "https://www.burton.com/en-us/products/womens-burton-crown-weatherproof-fleece-pullover-2202017-o",
+      "short": "crownfleece",
+      "pct": 50,
+      "img": "https://www.dealvault.us/img/burton-crown-fleece-womens.jpg",
+      "checked": "2026-12-22",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "burton-reserve-3l-pants-womens",
+      "name": "Burton women's Reserve 3L snow pants, 50% off",
+      "category": "clothing",
+      "store": "Burton",
+      "now": "169.98",
+      "was": "339.95",
+      "note": "Sold by Burton on its own sale page. Regular price $339.95 on Burton's page. Waterproof three-layer shell pants with taped seams, thigh vents and adjustable cuffs. Sizes S and XL were in stock when checked.",
+      "url": "https://www.burton.com/en-us/products/womens-burton-reserve-3l-pants-3065110-o",
+      "short": "reservepants",
+      "pct": 50,
+      "img": "https://www.dealvault.us/img/burton-reserve-3l-pants-womens.jpg",
+      "checked": "2026-12-22",
+      "added": "2026-12-22"
     }
   ]
 }

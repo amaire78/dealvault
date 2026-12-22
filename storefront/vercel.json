@@ -314,6 +314,21 @@
       "source": "/velocity",
       "destination": "https://www.burton.com/en-us/products/mens-burton-ak-velocity-gore-tex-2l-anorak-jacket-1497919-o",
       "permanent": false
+    },
+    {
+      "source": "/kimmy",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-ak-kimmy-gore-tex-2l-anorak-jacket-2128315-o",
+      "permanent": false
+    },
+    {
+      "source": "/crownfleece",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-crown-weatherproof-fleece-pullover-2202017-o",
+      "permanent": false
+    },
+    {
+      "source": "/reservepants",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-3l-pants-3065110-o",
+      "permanent": false
     }
   ]
 }
