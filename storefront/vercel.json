@@ -329,6 +329,16 @@
       "source": "/reservepants",
       "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-3l-pants-3065110-o",
       "permanent": false
+    },
+    {
+      "source": "/oakcrew",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-oak-crewneck-fleece-164411a-o",
+      "permanent": false
+    },
+    {
+      "source": "/anonhoodie",
+      "destination": "https://www.burton.com/en-us/products/mens-anon-pullover-hoodie-2153412-o",
+      "permanent": false
     }
   ]
 }
