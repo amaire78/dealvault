@@ -16,11 +16,6 @@
       "permanent": false
     },
     {
-      "source": "/xmastree",
-      "destination": "https://www.homedepot.com/p/Home-Accents-Holiday-7-5-ft-Summit-Twinkling-Pine-LED-Pre-Lit-Tree-T12-26HD76002/340096199",
-      "permanent": false
-    },
-    {
       "source": "/ninjafryer",
       "destination": "https://www.target.com/p/ninja-foodi-dz090gy-6qt-2-basket-air-fryer-gray/-/A-94646347",
       "permanent": false
@@ -338,6 +333,16 @@
     {
       "source": "/anonhoodie",
       "destination": "https://www.burton.com/en-us/products/mens-anon-pullover-hoodie-2153412-o",
+      "permanent": false
+    },
+    {
+      "source": "/heatedvest",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-thermshift-womens-heated-vest",
+      "permanent": false
+    },
+    {
+      "source": "/turkeyblind",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-4-6-person-turkey-hunting-blind-see-through-camo-ground-blind",
       "permanent": false
     }
   ]
