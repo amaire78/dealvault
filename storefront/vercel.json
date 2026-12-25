@@ -344,6 +344,16 @@
       "source": "/turkeyblind",
       "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-4-6-person-turkey-hunting-blind-see-through-camo-ground-blind",
       "permanent": false
+    },
+    {
+      "source": "/mensheatedvest",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-thermshift-mens-heated-hunting-vest",
+      "permanent": false
+    },
+    {
+      "source": "/merinotop",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-merino-200-hunting-men-s-wool-base-layer",
+      "permanent": false
     }
   ]
 }
