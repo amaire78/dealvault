@@ -96,11 +96,6 @@
       "permanent": false
     },
     {
-      "source": "/neonframe",
-      "destination": "https://www.awin1.com/cread.php?awinmid=118701&awinaffid=3031289&ued=https%3A%2F%2Fwww.apolosign.com%2Fproducts%2Fapolosign-10-1-inch-neon-digital-photo-frame",
-      "permanent": false
-    },
-    {
       "source": "/pilatesbangles",
       "destination": "https://www.awin1.com/cread.php?awinmid=96347&awinaffid=3031289&ued=https%3A%2F%2Fpersonalhour.com%2Fproducts%2Fweighted-pilates-bangles-adjustable-ankle-and-wrist-weights",
       "permanent": false
@@ -353,6 +348,21 @@
     {
       "source": "/merinotop",
       "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Fflash-sale-tidewe-merino-200-hunting-men-s-wool-base-layer",
+      "permanent": false
+    },
+    {
+      "source": "/timberjacket",
+      "destination": "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3031289&ued=https%3A%2F%2Fwww.tidewe.com%2Fproducts%2Ftimberghost-silent-windproof-deer-hunting-jacket",
+      "permanent": false
+    },
+    {
+      "source": "/whiteshirt",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-satin-button-down-shirts-cicybell-j7k266bs",
+      "permanent": false
+    },
+    {
+      "source": "/blackpants",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-black-dress-pants-h5n880hs",
       "permanent": false
     }
   ]
