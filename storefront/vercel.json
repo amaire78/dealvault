@@ -16,28 +16,8 @@
       "permanent": false
     },
     {
-      "source": "/ninjafryer",
-      "destination": "https://www.target.com/p/ninja-foodi-dz090gy-6qt-2-basket-air-fryer-gray/-/A-94646347",
-      "permanent": false
-    },
-    {
-      "source": "/cuisinart",
-      "destination": "https://www.target.com/p/cuisinart-1800w-air-fryer-toaster-oven-stainless-steel-finish/-/A-92969684",
-      "permanent": false
-    },
-    {
-      "source": "/ninjablender",
-      "destination": "https://www.target.com/p/ninja-professional-plus-blender-duo-with-auto-iq-bn753tgt/-/A-82809464",
-      "permanent": false
-    },
-    {
       "source": "/dewalt",
       "destination": "https://www.homedepot.com/p/DEWALT-20V-MAX-8-in-Brushless-Cordless-Battery-Powered-Mini-Pruning-Chainsaw-Tool-Only-DCCS623B/322138735",
-      "permanent": false
-    },
-    {
-      "source": "/roku",
-      "destination": "https://www.target.com/p/roku-streaming-stick-2025-hd-roku-streaming-device-with-voice-remote-free-and-live-tv-access/-/A-94570936",
       "permanent": false
     },
     {
@@ -363,6 +343,16 @@
     {
       "source": "/blackpants",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-black-dress-pants-h5n880hs",
+      "permanent": false
+    },
+    {
+      "source": "/reserveinsulated",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-2l-insulated-jacket-3025410-o",
+      "permanent": false
+    },
+    {
+      "source": "/kimmy3l",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-ak-kimmy-gore-tex-3l-stretch-jacket-2195914-o",
       "permanent": false
     }
   ]
