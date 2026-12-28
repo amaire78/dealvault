@@ -31,11 +31,6 @@
       "permanent": false
     },
     {
-      "source": "/hoodie",
-      "destination": "https://www.burton.com/en-us/products/burton-cinder-fleece-pullover-hoodie-2383410-o",
-      "permanent": false
-    },
-    {
       "source": "/burtonjacket",
       "destination": "https://www.burton.com/en-us/products/womens-burton-ak-upshift-gore-tex-2l-jacket-2128215-o",
       "permanent": false
@@ -131,16 +126,6 @@
       "permanent": false
     },
     {
-      "source": "/blacksweater",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-half-sleeve-sweaters-cicybell-nx2597hs",
-      "permanent": false
-    },
-    {
-      "source": "/whitesweater",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-half-sleeve-sweaters-cicybell-nx2597bs",
-      "permanent": false
-    },
-    {
       "source": "/rufflesweater",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-beige-ruffle-sleeve-cropped-sweaters-cicybell-g3p781ms",
       "permanent": false
@@ -148,11 +133,6 @@
     {
       "source": "/tunicsweater",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-casual-long-sleeve-sweaters-cicybell-m7d637hs",
-      "permanent": false
-    },
-    {
-      "source": "/brownsweater",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-half-sleeve-sweaters-cicybell-nx2597br",
       "permanent": false
     },
     {
@@ -223,11 +203,6 @@
     {
       "source": "/suedejacket",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-navy-faux-suede-leather-jacket-cicybell-h9h450nb",
-      "permanent": false
-    },
-    {
-      "source": "/ruffletee",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-pink-ruffle-short-sleeve-t-shirt-cicybell-nx2593fs",
       "permanent": false
     },
     {
@@ -353,6 +328,21 @@
     {
       "source": "/kimmy3l",
       "destination": "https://www.burton.com/en-us/products/womens-burton-ak-kimmy-gore-tex-3l-stretch-jacket-2195914-o",
+      "permanent": false
+    },
+    {
+      "source": "/reservebib",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-2l-stretch-bib-pants-3026610-o",
+      "permanent": false
+    },
+    {
+      "source": "/greycoat",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-dark-grey-long-pea-lapel-work-overcoat-cicy-bell-n5z077dg",
+      "permanent": false
+    },
+    {
+      "source": "/corduroy",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-corduroy-zipper-collared-jackets-cicy-bell-g3p888br",
       "permanent": false
     }
   ]
