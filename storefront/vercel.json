@@ -106,11 +106,6 @@
       "permanent": false
     },
     {
-      "source": "/navyjeans",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-navy-wide-leg-jeans-h5n924na",
-      "permanent": false
-    },
-    {
       "source": "/knittop",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-coffee-long-sleeve-knit-tops-cicybell-m5a612cf",
       "permanent": false
@@ -336,13 +331,18 @@
       "permanent": false
     },
     {
-      "source": "/greycoat",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-dark-grey-long-pea-lapel-work-overcoat-cicy-bell-n5z077dg",
+      "source": "/beigecardigan",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-beige-button-down-cardigans-cicybell-n5z079ms",
       "permanent": false
     },
     {
-      "source": "/corduroy",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-corduroy-zipper-collared-jackets-cicy-bell-g3p888br",
+      "source": "/flaredpants",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-apricot-flared-dress-pants-cicybell-n5z097xs",
+      "permanent": false
+    },
+    {
+      "source": "/longcardigan",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-long-cardigan-sweaters-cicybell-g3p891br",
       "permanent": false
     }
   ]
