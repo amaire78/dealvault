@@ -306,11 +306,6 @@
       "permanent": false
     },
     {
-      "source": "/whiteshirt",
-      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-white-satin-button-down-shirts-cicybell-j7k266bs",
-      "permanent": false
-    },
-    {
       "source": "/blackpants",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fcicy-bell-womens-black-dress-pants-h5n880hs",
       "permanent": false
@@ -343,6 +338,16 @@
     {
       "source": "/longcardigan",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-brown-long-cardigan-sweaters-cicybell-g3p891br",
+      "permanent": false
+    },
+    {
+      "source": "/burgundysweater",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-burgundy-casual-long-sleeve-sweaters-cicybell-m7d637jh",
+      "permanent": false
+    },
+    {
+      "source": "/flarepants",
+      "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-dress-work-pants-cicybell-n5z086hs",
       "permanent": false
     }
   ]
