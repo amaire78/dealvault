@@ -1,0 +1,40 @@
+name: Deal video maker (test)
+
+# Makes short slideshow videos + captions for DealVault deals. Posts nothing.
+# Test: runs on pushes to the video-maker-test branch.
+# Later: the posting robot can start it with "workflow_dispatch" and a deal id.
+on:
+  push:
+    branches: [video-maker-test]
+  workflow_dispatch:
+    inputs:
+      deal_ids:
+        description: "Deal ids, space separated (or 'newest')"
+        required: true
+        default: "newest"
+
+permissions:
+  contents: read
+
+jobs:
+  make-video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install video tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg imagemagick fonts-inter fonts-dejavu-core > /dev/null
+      - name: Make videos
+        env:
+          DEAL_IDS: ${{ github.event.inputs.deal_ids || 'tgt-beats-studio-pro hd-hah-26hd76002 tidewe-vis270-blind' }}
+        run: |
+          python3 video/make_deal_video.py $DEAL_IDS
+          rm -rf out/work-*
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deal-videos
+          path: out/
+          retention-days: 7
