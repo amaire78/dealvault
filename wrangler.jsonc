@@ -1,0 +1,10 @@
+// Cloudflare Worker "dealvault": serves the storefront folder as plain files.
+// Short links come from storefront/_redirects (made by scripts/render_deals.py).
+{
+  "name": "dealvault",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./storefront",
+    "not_found_handling": "404-page"
+  }
+}
