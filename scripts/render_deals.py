@@ -4,14 +4,15 @@
 How to add or remove a deal:
   1. Edit storefront/deals.json (add, update 'checked', or delete an entry).
   2. Run: python3 scripts/render_deals.py
-  3. Commit and push to main (Vercel deploys it).
+  3. Commit and push to main (Cloudflare Pages deploys it; Vercel too if used).
 Publer reads https://www.dealvault.us/deals.json and posts only deals whose
 'checked' date is today (Chicago time).
 
 Short links: every deal gets a 'short' name (for example 'ryobi'), so
 dealvault.us/ryobi goes straight to that deal's store page. If a deal has no
 'short', this script picks one from the first words of its name and saves it
-into deals.json. The links are written into storefront/vercel.json. A short
+into deals.json. The links are written into storefront/_redirects (used by
+Cloudflare Pages) and storefront/vercel.json (used by Vercel). A short
 link for a removed deal shows the 404 page, which points to today's deals.
 """
 import html, json, pathlib, re, datetime
@@ -27,6 +28,7 @@ link = lambda d: d.get('aff_url') or d['url']
 note_for = lambda items: NOTE_AFF if any(d.get('aff_url') for d in items) else NOTE
 e = lambda s: html.escape(str(s), quote=True)
 VERCEL = ROOT / 'vercel.json'
+CF_REDIRECTS = ROOT / '_redirects'
 FIXED_REDIRECTS = [
     {'source': '/README.md', 'destination': '/', 'permanent': False},
     {'source': '/DEPLOYMENT.md', 'destination': '/', 'permanent': False},
@@ -74,6 +76,12 @@ def write_redirects(deals):
     conf = json.loads(VERCEL.read_text()) if VERCEL.exists() else {}
     conf['redirects'] = reds
     VERCEL.write_text(json.dumps(conf, indent=2) + '\n')
+    # Cloudflare Pages: one "source destination code" line per redirect (302 = not permanent)
+    lines = ['# Made by scripts/render_deals.py. Do not edit by hand.']
+    for r in reds:
+        assert ' ' not in r['source'] + r['destination'], r
+        lines.append(f"{r['source']} {r['destination']} {301 if r['permanent'] else 302}")
+    CF_REDIRECTS.write_text('\n'.join(lines) + '\n')
 
 def fmt_date(d):
     dt = datetime.date.fromisoformat(d)
