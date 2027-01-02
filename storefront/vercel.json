@@ -349,6 +349,21 @@
       "source": "/flarepants",
       "destination": "https://www.awin1.com/cread.php?awinmid=124976&awinaffid=3031289&ued=https%3A%2F%2Fcicybell.com%2Fproducts%2Fwomens-black-dress-work-pants-cicybell-n5z086hs",
       "permanent": false
+    },
+    {
+      "source": "/reserve2l",
+      "destination": "https://www.burton.com/en-us/products/womens-burton-reserve-2l-jacket-3025610-o",
+      "permanent": false
+    },
+    {
+      "source": "/reservemens",
+      "destination": "https://www.burton.com/en-us/products/mens-burton-reserve-2l-insulated-jacket-3025310-o",
+      "permanent": false
+    },
+    {
+      "source": "/elmore",
+      "destination": "https://www.burton.com/en-us/products/burton-elmore-pullover-hoodie-3020510-o",
+      "permanent": false
     }
   ]
 }
