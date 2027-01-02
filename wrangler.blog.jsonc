@@ -1,0 +1,14 @@
+// Cloudflare Worker "dealvault-blog": serves blog.dealvault.us from the repo root
+// (index.html, blog/, sitemap.xml, robots.txt, _redirects). Files listed in
+// .assetsignore (the storefront, scripts, settings) are not served.
+// html_handling "none" keeps the .html addresses exactly as the sitemap lists them.
+{
+  "name": "dealvault-blog",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": ".",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

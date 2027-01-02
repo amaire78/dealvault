@@ -1,0 +1,13 @@
+# Files the blog Worker (wrangler.blog.jsonc) must not serve
+.git
+.github
+.wrangler
+node_modules
+storefront
+scripts
+wrangler.jsonc
+wrangler.blog.jsonc
+vercel.json
+.assetsignore
+.gitignore
+*.md
